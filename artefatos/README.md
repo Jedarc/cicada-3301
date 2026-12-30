@@ -16,3 +16,6 @@ Imprensa, livros, e-mails vazados, logs de IRC, código de terceiros e dumps com
 
 ## Direitos
 Os direitos do material pertencem a seus autores. Ele está aqui para estudo, sem licença de reutilização. Se algo for seu e quiser a remoção, abra uma issue.
+
+## Cópias removidas
+Vários arquivos foram publicados em mais de uma etapa. Guardamos um só; [`duplicados.txt`](duplicados.txt) diz onde cada um estava. Páginas HTML originais de 2014 que citam imagens na própria pasta podem não exibi-las.

@@ -1,8 +1,3 @@
-<!-- navegação -->
-[Início](../../../README.md) · [Comece aqui](../../../docs/00-introducao.md) · [Desafios](../../README.md) · [2012](../../../docs/01-2012.md) · [2013](../../../docs/02-2013.md) · [2014](../../../docs/03-2014.md) · [2015–2017](../../../docs/04-2015-2017.md) · [Liber Primus](../../../docs/05-liber-primus.md) · [Fontes](../../../docs/07-fontes.md)
-
----
-
 # 2012 / 3: a chave que estava na cara
 
 [Desafios](../../README.md) · passo 3 de 4 · Difícil
@@ -52,6 +47,3 @@ São numerais maias, que contam em base 20: um ponto vale 1, uma barra vale 5, a
 A sequência começa com `10, 2, 14`. Confira o restante na solução.
 
 [Ver solução](SOLUCAO.md) · [Passo anterior](../02-outguess/README.md) · [Próximo passo](../04-mabinogion/README.md)
-
----
-Na história: [o que aconteceu em 2012](../../../docs/01-2012.md) (**conta as respostas**)
