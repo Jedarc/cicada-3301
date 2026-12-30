@@ -17,7 +17,7 @@ Deslocando todos os caracteres de uma vez:
 python3 -c "print(''.join(chr(ord(character) - 4) for character in 'lxxt>33m2mqkyv2gsq3q=w]O2ntk'))"
 ```
 
-O endereço está morto; a imagem é `artefatos/2012/m9sYK.jpg`.
+O endereço está morto; a imagem é [`artefatos/2012/m9sYK.jpg`](../../../artefatos/2012/m9sYK.jpg).
 
 ---
 [← Voltar ao desafio](README.md) · [Próximo desafio →](../02-outguess/README.md)

@@ -34,7 +34,7 @@ done
 unset GNUPGHOME
 ```
 
-Os rótulos de alguns arquivos em `artefatos/pgp/messages/` repetem a mesma mensagem com nomes diferentes (por exemplo, `onion-welcome`, `final-message` e `liber-primus-release` de 2014).
+Os rótulos de alguns arquivos em [`artefatos/pgp/messages/`](../artefatos/pgp/messages) repetem a mesma mensagem com nomes diferentes (por exemplo, `onion-welcome`, `final-message` e `liber-primus-release` de 2014).
 
 ---
 [← Liber Primus](05-liber-primus.md) · [Fontes →](07-fontes.md)
