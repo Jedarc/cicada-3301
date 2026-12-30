@@ -3,7 +3,7 @@ name: Página de áudios
 on:
   push:
     branches: [main]
-    paths: [site/**, artefatos/**, .github/workflows/pages.yml]
+    paths: [site/**, artefatos/**, ferramentas/**, .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -21,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: python3 ferramentas/verificar_links.py
+      - run: python3 ferramentas/verificar_runas.py
       - run: sha256sum --quiet -c artefatos.sha256
 
   build:

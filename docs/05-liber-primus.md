@@ -28,6 +28,35 @@
 
 As próprias páginas avisam: "THE PRIMES ARE SACRED. THE TOTIENT FUNCTION IS SACRED."
 
+## Ler e decifrar as runas
+[`ferramentas/runas.py`](../ferramentas/runas.py) translitera a transcrição e aplica Atbash, deslocamento, Vigenère e o fluxo de primos.
+
+```bash
+python3 ferramentas/runas.py --listar        # os trechos da transcrição
+python3 ferramentas/runas.py --trecho 7      # um trecho sem solução, transliterado
+python3 ferramentas/runas.py --trecho 0 --atbash --chave SUACHAVE   # teste uma hipótese
+```
+
+<details><summary>Como reproduzir cada trecho já resolvido (spoiler)</summary>
+
+| Trecho | Conteúdo | Comando: `python3 ferramentas/runas.py ...` |
+|---|---|---|
+| 0 | Um aviso | `--trecho 0 --atbash` |
+| 1 | Boas-vindas | `--trecho 1 --chave DIVINITY --f-em-claro 4,5,6,7,10,11,14,18,20,21,25` |
+| 2 | Um pouco de sabedoria | `--trecho 2` |
+| 3 | Primeiro koan | `--trecho 3 --atbash --deslocamento 3` |
+| 4 | A perda da divindade | `--trecho 4` |
+| 5 | Segundo koan | `--trecho 5 --chave FIRFUMFERENFE --f-em-claro 2,3` |
+| 6 | Uma instrução | `--trecho 6` |
+| 16 | Um fim | `--trecho 16 --primos --f-em-claro 4` |
+| 17 | Parábola | `--trecho 17` |
+
+A saída usa a grafia das runas: não há runa para K, Q ou V, e uma runa só vale `ING` ou `NG`. Por isso aparecem `LICE` (like), `CWESTIAN` (question) e `THNGS` (things).
+
+</details>
+
+Os trechos 7 a 15 seguem sem solução. O trecho 10 tem só algumas runas no meio de números.
+
 ## A pendência mais concreta
 A página 73 diz que existe na deep web uma página cujo hash é:
 
