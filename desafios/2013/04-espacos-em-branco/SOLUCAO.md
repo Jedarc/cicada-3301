@@ -16,4 +16,4 @@ O texto, sem as quebras de linha:
 O serviço saiu do ar; não o visite.
 
 ---
-[← Voltar ao desafio](README.md) · [Ver o resto da história →](../../../docs/02-2013.md)
+[← Voltar ao desafio](README.md) · [Começar 2014 →](../../2014/01-autoconfianca/README.md)

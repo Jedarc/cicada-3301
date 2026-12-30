@@ -34,4 +34,4 @@ Espaço vale 0 e tab vale 1.
 ## Acertou?
 O texto é um convite e termina com um endereço `.onion`, da rede Tor. **Não o visite.**
 
-[Ver solução](SOLUCAO.md) · [Passo anterior](../03-761/README.md) · Depois: [o que veio a seguir na história](../../../docs/02-2013.md)
+[Ver solução](SOLUCAO.md) · [Passo anterior](../03-761/README.md) · [Começar 2014 →](../../2014/01-autoconfianca/README.md)

@@ -23,6 +23,11 @@ Veja a [trilha dos desafios](desafios/README.md), com o que cada passo ensina e 
 | 2013 / 2 | [O CD](desafios/2013/02-cd/README.md) |
 | 2013 / 3 | [Os tweets e a música](desafios/2013/03-761/README.md) |
 | 2013 / 4 | [A mensagem em branco](desafios/2013/04-espacos-em-branco/README.md) |
+| 2014 / 1 | [Autoconfiança](desafios/2014/01-autoconfianca/README.md) |
+| 2014 / 2 | [A chave pequena demais](desafios/2014/02-rsa/README.md) |
+| 2014 / 3 | [Paciência é uma virtude](desafios/2014/03-paciencia/README.md) |
+| 2014 / 4 | [O que há entre as imagens](desafios/2014/04-quadrado-magico/README.md) |
+| 2014 / 5 | [Para quem ficou para trás](desafios/2014/05-pagina-cifrada/README.md) |
 
 **Aviso de spoiler:** tudo abaixo conta as soluções.
 

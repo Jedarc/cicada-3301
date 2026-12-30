@@ -22,6 +22,15 @@ Várias pistas vêm assinadas: veja [como validar uma assinatura PGP](../docs/06
 | 3 | [Os tweets e a música](2013/03-761/README.md) | Hexdump e XOR | Difícil | `python3` |
 | 4 | [A mensagem em branco](2013/04-espacos-em-branco/README.md) | Binário e ASCII | Média | Docker ou Podman, `gpg`, `python3` |
 
+## 2014
+| Passo | Desafio | Você vai aprender | Dificuldade | Precisa de |
+|---|---|---|---|---|
+| 1 | [Autoconfiança](2014/01-autoconfianca/README.md) | Código de livro por parágrafo, sentença e palavra | Média | Docker ou Podman, `gpg`, `python3` |
+| 2 | [A chave pequena demais](2014/02-rsa/README.md) | RSA e fatoração | Média | Docker ou Podman, `gpg`, `python3` |
+| 3 | [Paciência é uma virtude](2014/03-paciencia/README.md) | Bits invertidos, XOR e transposição | Difícil | Docker ou Podman, `gpg`, `python3` |
+| 4 | [O que há entre as imagens](2014/04-quadrado-magico/README.md) | Dados escondidos depois do fim de um arquivo | Média | `xxd` |
+| 5 | [Para quem ficou para trás](2014/05-pagina-cifrada/README.md) | Transposição de colunas | Média | Docker ou Podman, `python3` |
+
 ## Como cada página funciona
 - **Onde estamos:** o que aconteceu até ali.
 - **Sua missão:** o que descobrir e que cara a resposta tem.

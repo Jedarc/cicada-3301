@@ -4,19 +4,10 @@
 Uso: ferramentas/espacos_para_texto.py mensagem.asc
 Espaço vale 0 e tab vale 1. Só o corpo entre o cabeçalho PGP e a assinatura é lido.
 """
-import sys
-
 from linha_de_comando import read_arguments, read_text
+from mensagem_assinada import signed_body
 
 BITS = {" ": "0", "\t": "1"}
-
-
-def signed_body(message: str) -> str:
-    _, found_header, after_header = message.partition("Hash: ")
-    body, found_signature, _ = after_header.partition("-----BEGIN PGP SIGNATURE")
-    if not found_header or not found_signature:
-        sys.exit("não encontrei uma mensagem PGP assinada no arquivo")
-    return body.partition("\n")[2]  # descarta o resto da linha "Hash: ..."
 
 
 def decode_whitespace(text: str) -> str:
