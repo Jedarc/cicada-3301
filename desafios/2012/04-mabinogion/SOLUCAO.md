@@ -4,8 +4,12 @@
 ferramentas/extrair_outguess.sh acervos/cicada-solvers/assets/2012/1CcV1.jpg
 python3 ferramentas/decifrar_por_chave.py acervos/rtkd-iddqd/2012/02/mabinogion_transcript \
   10,2,14,7,19,6,18,12,7,8,17,0,19,7,14,18,14,19,13,0,1,2,0 > saida/mabinogion.txt
+sed -i '66s/bright\.  And the third six/bright. And the third  six/; 67s/meat\. And/meat.  And/
+        72s/Now the/Now  the/; 74s/they brought/they  brought/' saida/mabinogion.txt
 python3 ferramentas/codigo_de_livro.py saida/mabinogion.txt saida/1CcV1.jpg.txt
 ```
+
+O `sed` existe porque a transcrição cifrada tem espaços duplos fora do lugar nas linhas 66, 67, 72 e 74, e o código de livro conta espaços. Sem ele, o final sai como `nine si  oh  ihht`.
 
 O texto começa com "King Arthur was at Caerlleon upon Usk". O código devolve:
 

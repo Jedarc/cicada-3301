@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Confere se um arquivo foi assinado pela chave do 3301, num chaveiro temporário.
+# Confere a assinatura do 3301 num chaveiro temporário e mostra SOMENTE o texto assinado.
 # Uso: ferramentas/verificar_assinatura.sh mensagem.txt
 set -euo pipefail
 
@@ -12,9 +12,12 @@ export GNUPGHOME
 trap 'gpgconf --kill all; rm -rf "$GNUPGHOME"' EXIT
 
 gpg --batch --quiet --import "$public_key"
-status="$(gpg --batch --status-fd 1 --verify "$1" 2>/dev/null || true)"
-if grep -q "VALIDSIG $fingerprint" <<<"$status"; then
-    echo "VÁLIDA: assinada pela chave 7A35090F"
+if gpg --batch --quiet --status-file "$GNUPGHOME/status" --output "$GNUPGHOME/signed.txt" \
+        --decrypt -- "$1" 2>/dev/null \
+    && grep -q "^\[GNUPG:\] VALIDSIG $fingerprint " "$GNUPGHOME/status"; then
+    echo "VÁLIDA: assinada pela chave 7A35090F. Só o texto abaixo está autenticado:"
+    echo "-----"
+    cat -v "$GNUPGHOME/signed.txt"
 else
     echo "NÃO VERIFICADA: não atribua esta mensagem ao 3301"
     exit 1

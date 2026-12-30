@@ -22,4 +22,9 @@ A chave reinicia a cada linha. Só letras consomem posições. Use `ferramentas/
 No código, o primeiro número é a linha e o segundo é o caractere, contando espaços. Use `ferramentas/codigo_de_livro.py`.
 </details>
 
+<details><summary>Dica 4</summary>
+
+O começo faz sentido e o fim vira lixo? A chave está certa. Olhe os espaços duplos das linhas perto do erro: a transcrição não é perfeita.
+</details>
+
 Conferir: [SOLUCAO.md](SOLUCAO.md)
