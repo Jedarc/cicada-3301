@@ -4,6 +4,8 @@
 
 Aqui você refaz o caminho dos participantes, na mesma ordem e com as mesmas pistas. Cada passo entrega o que o próximo precisa. Comece por 2012.
 
+Várias pistas vêm assinadas: veja [como validar uma assinatura PGP](../docs/06-assinaturas-pgp.md#validar-por-conta-própria).
+
 ## 2012
 | Passo | Desafio | Você vai aprender | Dificuldade | Precisa de |
 |---|---|---|---|---|

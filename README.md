@@ -32,7 +32,7 @@ Veja a [trilha dos desafios](desafios/README.md), com o que cada passo ensina e 
 3. [2014: onions e o caminho até o Liber Primus](docs/03-2014.md)
 4. [2015 a 2017: as últimas mensagens](docs/04-2015-2017.md)
 5. [Liber Primus: o que foi e o que não foi resolvido](docs/05-liber-primus.md)
-6. [Assinaturas PGP: verificação feita aqui](docs/06-assinaturas-pgp.md)
+6. [Assinaturas PGP: como validar por conta própria](docs/06-assinaturas-pgp.md)
 7. [Fontes e contas](docs/07-fontes.md)
 8. [O CD de 2013: auditoria e boot seguro](docs/08-iso-2013.md)
 
