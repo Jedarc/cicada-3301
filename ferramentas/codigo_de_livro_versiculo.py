@@ -10,13 +10,15 @@ import pathlib
 import re
 import sys
 
+from caminhos import caminho_dentro_da_pasta
+
 
 def main() -> None:
     if len(sys.argv) != 3:
         sys.exit(__doc__)
-    book_lines = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8").splitlines()
+    book_lines = pathlib.Path(caminho_dentro_da_pasta(sys.argv[1])).read_text(encoding="utf-8").splitlines()
     verses = dict(line.split("\t", 1) for line in book_lines if "\t" in line)
-    code = pathlib.Path(sys.argv[2]).read_text(encoding="utf-8", errors="replace")
+    code = pathlib.Path(caminho_dentro_da_pasta(sys.argv[2])).read_text(encoding="utf-8", errors="replace")
     message = []
     for chapter, verse, position, literal in re.findall(
             r"^(?:([IVX]+):(\d+):(\d+)|(\d))[ \t\r]*$", code, re.MULTILINE):

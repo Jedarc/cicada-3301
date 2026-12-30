@@ -7,11 +7,13 @@ Espaço vale 0 e tab vale 1. Só o corpo entre o cabeçalho PGP e a assinatura �
 import pathlib
 import sys
 
+from caminhos import caminho_dentro_da_pasta
+
 
 def main() -> None:
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    message = pathlib.Path(sys.argv[1]).read_bytes().decode("utf-8", errors="replace")
+    message = pathlib.Path(caminho_dentro_da_pasta(sys.argv[1])).read_bytes().decode("utf-8", errors="replace")
     _, found_header, after_header = message.partition("Hash: ")
     body, found_signature, _ = after_header.partition("-----BEGIN PGP SIGNATURE")
     if not found_header or not found_signature:

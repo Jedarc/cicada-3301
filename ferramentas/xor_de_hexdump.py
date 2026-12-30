@@ -8,11 +8,14 @@ import pathlib
 import re
 import sys
 
+from caminhos import caminho_dentro_da_pasta
+
 
 def main() -> None:
     if len(sys.argv) != 4:
         sys.exit(__doc__)
-    hexdump_path, key_path, output_path = map(pathlib.Path, sys.argv[1:])
+    hexdump_path, key_path, output_path = (
+        pathlib.Path(caminho_dentro_da_pasta(argument)) for argument in sys.argv[1:])
     chunks = {}
     for offset, hexadecimal in re.findall(
             r"^[ \t]*([0-9a-f]{7}):[ \t]*((?:[0-9a-f]{2})+)", hexdump_path.read_text(), re.MULTILINE):

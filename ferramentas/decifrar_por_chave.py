@@ -9,6 +9,8 @@ import pathlib
 import string
 import sys
 
+from caminhos import caminho_dentro_da_pasta
+
 
 def decipher_line(line: str, key: list[int]) -> str:
     result = []
@@ -28,7 +30,7 @@ def main() -> None:
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     key = [int(value) for value in sys.argv[2].split(",")]
-    for line in pathlib.Path(sys.argv[1]).read_text(encoding="utf-8", errors="replace").splitlines():
+    for line in pathlib.Path(caminho_dentro_da_pasta(sys.argv[1])).read_text(encoding="utf-8", errors="replace").splitlines():
         print(decipher_line(line, key))
 
 
