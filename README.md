@@ -57,3 +57,6 @@ Tudo o que os desafios usam está em [`artefatos/`](artefatos/README.md). Os ace
 
 ## Contribuindo
 Antes de enviar mudanças em documentos: `python3 ferramentas/verificar_links.py`.
+
+## Licença
+Código em MIT, textos em CC BY 4.0, walkthroughs em GPL-3.0. O material do 3301 e de terceiros não é coberto: veja [LICENCAS.md](LICENCAS.md).
