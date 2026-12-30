@@ -17,7 +17,7 @@ O texto começa com "King Arthur was at Caerlleon upon Usk". O código devolve:
 
 Telefone: **(214) 390-9608**. A linha foi desativada em 2012; não ligue, hoje pode ser de outra pessoa.
 
-A gravação que atendia está em [`artefatos/2012/03/answering_machine_2143909608.mp3`](../../../artefatos/2012/03/answering_machine_2143909608.mp3). Ela é o começo do próximo passo.
+A gravação que atendia está em [`artefatos/2012/03/answering_machine_2143909608.mp3`](../../../artefatos/2012/03/answering_machine_2143909608.mp3). Ela é o começo do próximo passo. [Ouvir no navegador](https://jedarc.github.io/cicada-3301/#telefone).
 
 ---
 [← Voltar ao desafio](README.md) · [Ver o resto da história →](../../../docs/01-2012.md)

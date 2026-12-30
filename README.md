@@ -9,6 +9,8 @@ Em 2012, uma imagem anônima na internet convidou "pessoas altamente inteligente
 ## Para jogar
 Precisa de `git`, `python3`, `gpg` e Docker ou Podman. Rode os comandos a partir da raiz do repositório.
 
+Quer ouvir os áudios sem baixar? [Página de áudios](https://jedarc.github.io/cicada-3301/).
+
 Veja a [trilha dos desafios](desafios/README.md), com o que cada passo ensina e sua dificuldade.
 
 | Passo | Desafio |
