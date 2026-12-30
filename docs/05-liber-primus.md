@@ -91,6 +91,7 @@ São 512 bits. O algoritmo não é informado, e a página nunca foi encontrada.
 - Procure cifras de fluxo longas ou *autokey* (a chave é o próprio texto); análise de frequência sozinha não vai render.
 - Hipóteses baratas de automatizar: fluxos derivados de primos e totiente com deslocamentos e reinícios por seção; crib dragging com o vocabulário das páginas resolvidas.
 - A comunidade já tentou muita coisa em força bruta. Registre o que testar, para não repetir.
+- Desenhos, a tabela da página 32 e o que já testamos: [pistas em aberto](09-pistas-em-aberto.md).
 
 ---
 [← 2015–2017](04-2015-2017.md) · [Assinaturas PGP →](06-assinaturas-pgp.md)
