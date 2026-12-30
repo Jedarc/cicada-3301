@@ -23,13 +23,31 @@
 ## Gematria Primus: 29 runas, 29 primeiros primos
 `F=2 U=3 TH=5 O=7 R=11 C/K=13 G=17 W=19 H=23 N=29 I=31 J=37 EO=41 P=43 X=47 S/Z=53 T=59 B=61 E=67 M=71 L=73 NG=79 OE=83 D=89 A=97 AE=101 Y=103 IA=107 EA=109`
 
-## Técnicas que funcionaram
-- Transliteração direta.
-- Atbash (alfabeto invertido), com ou sem deslocamento.
-- Vigenère sobre as 29 runas, com chaves tiradas do próprio texto (ex.: `DIVINITY`, `FIRFUMFERENFE`), com algumas runas F deixadas em claro.
-- Página 73: fluxo `totiente(primo_n) = primo_n − 1`, módulo 29.
+## Como as páginas resolvidas foram abertas
+Ninguém precisou descobrir o alfabeto: a tabela da Gematria Primus foi entregue pelo próprio 3301 [em 2013](02-2013.md). Com ela, qualquer página vira letras. O trabalho é desfazer a cifra que vem por cima, e não há um método único.
 
-As próprias páginas avisam: "THE PRIMES ARE SACRED. THE TOTIENT FUNCTION IS SACRED."
+| Páginas | Cifra | O que ela faz | O que denuncia ou abre |
+|---|---|---|---|
+| 05, 10 a 13, 16, 74 | nenhuma | cada runa já é a letra certa | basta transliterar e sai inglês |
+| 01 | **Atbash** | alfabeto de trás para a frente: a primeira runa vale a última | não tem chave: é só tentar |
+| 06 a 09 | Atbash e deslocamento de 3 | inverte e anda 3 posições | são 29 deslocamentos possíveis: dá para testar todos |
+| 03, 04 | **Vigenère**, chave `DIVINITY` | cada posição anda o tanto que a letra da chave manda, e a chave se repete | adivinhar o começo (`WELCOME`) revela a chave |
+| 14, 15 | Vigenère, chave `FIRFUMFERENFE` | o mesmo | a frequência das letras lembrava inglês, mas não fechava |
+| 73 | **fluxo de primos** | a 1ª runa anda 2−1, a 2ª 3−1, a 3ª 5−1, e assim por diante | a página 05 avisa: os primos e a função totiente são sagrados |
+
+O Atbash é antigo: nasceu no alfabeto hebraico e o nome junta as primeiras e as últimas letras dele. A Vigenère é do século 16. A função totiente de um primo é o próprio primo menos 1.
+
+**O que está registrado e o que é reconstrução.** As [notas de quem resolvia na época](https://github.com/cicada-solvers/The-Complete-Cicada3301-Archive/blob/8300e9a242257934c91fcc4fc315b70632c25e01/2014/additional%20docs/Titanpads%20from%20time%20of%20solving/The%20complete%20story%20of%20onion%206.txt) contam o caso das páginas 14 e 15: a contagem de letras batia com o inglês, menos em algumas, e isso levou primeiro a suspeitar de outra cifra. A chave é *circumference* com F no lugar de C, e duas runas F ficaram sem cifra, o que atrapalhou. Para as outras páginas não encontrei registro de como a ideia surgiu; a última coluna mostra um caminho que funciona hoje, e você pode refazê-lo nos [desafios](../desafios/README.md#liber-primus).
+
+## Por que as outras resistem
+Nas páginas 17 a 72 não se sabe qual é o método, e o texto quase não dá pistas.
+
+- **As letras ficam niveladas.** Em um texto, algumas letras aparecem muito mais que outras, e as cifras simples preservam esse desequilíbrio. Ali as 29 runas aparecem quase na mesma proporção, como em um sorteio. Isso descarta Atbash, deslocamento e substituição, e torna improvável uma chave curta.
+- **A chave parece longa ou sem repetição.** Se for aleatória e não estiver escondida em lugar nenhum, decifrar é impossível, com qualquer computador.
+- **As runas F multiplicam as tentativas.** Se algumas ficaram sem cifra, como nas páginas resolvidas, cada hipótese de chave precisa testar também quais pular.
+- **Não há como saber se você está perto.** Um método quase certo pode produzir o mesmo lixo que um totalmente errado.
+
+Há uma brecha: uma runa repetida duas vezes seguidas deveria aparecer em 3,4% dos casos, e na maioria desses trechos aparece em 0,5% a 1%. O acaso não faz isso, então o método provavelmente evita repetir a runa anterior. Ninguém explicou como. Para medir você mesmo: `python3 ferramentas/estatisticas_runas.py`.
 
 ## Ler e decifrar as runas
 [`ferramentas/runas.py`](../ferramentas/runas.py) translitera a transcrição e aplica Atbash, deslocamento, Vigenère e o fluxo de primos.
@@ -70,7 +88,7 @@ A página 73 diz que existe na deep web uma página cujo hash é:
 São 512 bits. O algoritmo não é informado, e a página nunca foi encontrada.
 
 ## Por onde atacar (opinião)
-- O texto cifrado das páginas não resolvidas é estatisticamente quase uniforme, com pouquíssimas runas repetidas em sequência. Isso aponta para cifra de fluxo longa ou autokey, não Vigenère de chave curta. Análise de frequência sozinha não vai render.
+- Procure cifras de fluxo longas ou *autokey* (a chave é o próprio texto); análise de frequência sozinha não vai render.
 - Hipóteses baratas de automatizar: fluxos derivados de primos e totiente com deslocamentos e reinícios por seção; crib dragging com o vocabulário das páginas resolvidas.
 - A comunidade já tentou muita coisa em força bruta. Registre o que testar, para não repetir.
 

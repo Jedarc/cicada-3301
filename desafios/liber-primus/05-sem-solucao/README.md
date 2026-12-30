@@ -7,6 +7,8 @@
 ## Onde estamos
 As páginas [17 a 72](../../../artefatos/liber-primus/paginas/) continuam **sem solução desde 2014**. Na transcrição, são os trechos `7` a `15`. Daqui em diante não há resposta para conferir.
 
+Antes, se quiser, leia [como as outras foram abertas e por que estas resistem](../../../docs/05-liber-primus.md#como-as-páginas-resolvidas-foram-abertas) (tem spoilers).
+
 ## Sua missão
 Entender por que essas páginas resistem e testar uma ideia sua sem repetir o que já falhou.
 
