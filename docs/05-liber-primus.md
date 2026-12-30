@@ -1,10 +1,11 @@
 # Liber Primus
 
 ## Onde está
-- [75 páginas, 00 a 74](../acervos/rtkd-iddqd/liber-primus__images--full/)
-- [Só o bloco final (17 a 74, numerado 0 a 57)](../acervos/rtkd-iddqd/liber-primus__images--unsolved/)
-- [Transcrição mestre em runas](../acervos/rtkd-iddqd/liber-primus__transcription--master/liber-primus__transcription--master.txt)
-- [Texto claro conhecido](../acervos/rtkd-iddqd/liber-primus__translation/liber-primus__translation.txt)
+- [75 páginas, 00 a 74](../artefatos/liber-primus/paginas/). O bloco final, 17 a 74, é numerado de 0 a 57 em algumas fontes
+- [Transcrição mestre em runas](../artefatos/liber-primus/transcricao-runas.txt)
+- [Texto claro conhecido](../artefatos/liber-primus/texto-claro.txt)
+
+![página 00, o aviso](../artefatos/liber-primus/paginas/00.jpg)
 
 ## Estado
 | Páginas | Situação |

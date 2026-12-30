@@ -1,7 +1,7 @@
 # Solução
 
 ```bash
-ferramentas/extrair_outguess.sh acervos/cicada-solvers/assets/2012/1CcV1.jpg
+ferramentas/extrair_outguess.sh artefatos/2012/1CcV1.jpg
 cat saida/1CcV1.jpg.txt
 ```
 

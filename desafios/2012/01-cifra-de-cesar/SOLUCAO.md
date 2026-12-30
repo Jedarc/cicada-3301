@@ -1,7 +1,7 @@
 # Solução
 
 ```bash
-tail -c 90 acervos/cicada-solvers/assets/2012/1CcV1.jpg
+tail -c 90 artefatos/2012/1CcV1.jpg
 python3 ferramentas/cifra_de_cesar.py 'lxxt>33m2mqkyv2gsq3q=w]O2ntk' -4
 ```
 
@@ -17,4 +17,4 @@ Deslocando todos os caracteres de uma vez:
 python3 -c "print(''.join(chr(ord(character) - 4) for character in 'lxxt>33m2mqkyv2gsq3q=w]O2ntk'))"
 ```
 
-O endereço está morto; a imagem é `acervos/cicada-solvers/assets/2012/m9sYK.jpg`.
+O endereço está morto; a imagem é `artefatos/2012/m9sYK.jpg`.

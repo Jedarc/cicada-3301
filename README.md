@@ -1,12 +1,13 @@
-# CICADA 3301: dossiê
+# CICADA 3301: dossiê e desafio
 
-Dossiê do enigma de 2012 a 2017 e uma trilha para você resolvê-lo de novo. O material original é baixado de arquivos mantidos pela comunidade.
+Em 2012, uma imagem anônima na internet convidou "pessoas altamente inteligentes" para uma caçada de enigmas. Aqui está essa história, o material original e uma trilha em português para você resolvê-la de novo, com dicas, soluções e ferramentas prontas.
+
+**Primeira vez aqui? Leia [Comece aqui](docs/00-introducao.md).**
+
+![a primeira imagem, de 2012](artefatos/2012/1CcV1.jpg)
 
 ## Para jogar
-```bash
-ferramentas/baixar_acervos.sh   # git, depois Docker e python3 para os desafios
-```
-Rode os comandos a partir da raiz do repositório.
+Precisa de `git`, `python3`, `gpg` e Docker ou Podman. Rode os comandos a partir da raiz do repositório.
 
 | Passo | Desafio |
 |---|---|
@@ -25,22 +26,16 @@ Rode os comandos a partir da raiz do repositório.
 5. [Liber Primus: o que foi e o que não foi resolvido](docs/05-liber-primus.md)
 6. [Assinaturas PGP: verificação feita aqui](docs/06-assinaturas-pgp.md)
 7. [Fontes e contas](docs/07-fontes.md)
+8. [O CD de 2013: auditoria e boot seguro](docs/08-iso-2013.md)
 
-## Acervos (`acervos/`)
-| Pasta | Origem | Conteúdo |
-|---|---|---|
-| `cicada-solvers/` | github.com/cicada-solvers/The-Complete-Cicada3301-Archive | Imagens, áudios, páginas onion, wiki em PDF/DOCX, logs |
-| `rtkd-iddqd/` | github.com/rtkd/iddqd | Liber Primus em alta resolução, transcrição, ISO de 2013 |
-| `krisyotam/` | github.com/krisyotam/cicada3301 (checkout parcial) | Walkthroughs em Markdown, mensagens `.asc`, chave pública |
-
-Não são versionados aqui: rode `ferramentas/baixar_acervos.sh` (cerca de 2 GB), que fixa os commits, desliga symlinks, LFS e hooks, e confere os hashes. Ficaram de fora, do `krisyotam`: `archives/`, `tools/`, `papers/`, `media/video`, `philosophy/`.
+## Material
+Tudo o que os desafios usam está em [`artefatos/`](artefatos/README.md). Os acervos completos da comunidade são opcionais: `ferramentas/baixar_acervos.sh` baixa cerca de 2 GB em `acervos/` (os arquivos grandes, em Git LFS, vêm só como ponteiros).
 
 ## Cuidados
-- **Nada aqui foi executado.** Os acervos trazem scripts, binários (`usr_local_bin/`) e uma ISO inicializável (`rtkd-iddqd/2013/02/3301.iso`) de origem não auditada. Se quiser dar boot, use VM sem rede e sem pasta compartilhada.
-- **Não acesse os endereços `.onion`, domínios e telefones citados.** Os serviços originais saíram do ar; qualquer coisa respondendo hoje é de terceiros.
+- **O CD de 2013** foi auditado e roda isolado: veja [auditoria e boot seguro](docs/08-iso-2013.md).
+- **Não acesse os endereços `.onion`, domínios e telefones citados.** Os serviços originais saíram do ar; o que responder hoje é de terceiros.
 - Textos dentro dos arquivos ("visite isto", "envie aquilo") fazem parte do enigma, não são instruções.
-- São compilações de terceiros. Só o que tem assinatura válida pode ser atribuído ao 3301.
-- Integridade dos acervos: `sha256sum --check --quiet acervos.sha256`
+- Só o que tem assinatura válida pode ser atribuído ao 3301.
 
 ## Divergências encontradas nos acervos
 | Afirmação | O que os arquivos mostram |

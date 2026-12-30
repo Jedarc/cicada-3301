@@ -1,7 +1,7 @@
 # 2012 / 4: o Mabinogion
 
 **Material:**
-- `acervos/rtkd-iddqd/2012/02/mabinogion_transcript` (texto cifrado)
+- `artefatos/2012/02/mabinogion_transcript` (texto cifrado)
 - A chave do passo 3
 - O código de livro do passo 2 (`saida/1CcV1.jpg.txt`)
 

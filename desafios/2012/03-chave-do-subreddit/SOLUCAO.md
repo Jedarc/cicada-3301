@@ -2,7 +2,7 @@
 
 ```bash
 for image in KXLOP 8D7hN; do
-  ferramentas/extrair_outguess.sh "acervos/cicada-solvers/assets/2012/$image.jpg"
+  ferramentas/extrair_outguess.sh "artefatos/2012/$image.jpg"
   ferramentas/verificar_assinatura.sh "saida/$image.jpg.txt"
 done
 python3 -c "print(','.join(str(int(digit, 20)) for digit in 'a2e7j6ic78h0j7eiejd0120'))"

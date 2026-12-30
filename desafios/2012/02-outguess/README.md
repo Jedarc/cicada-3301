@@ -1,6 +1,8 @@
 # 2012 / 2: o pato
 
-**Material:** `acervos/cicada-solvers/assets/2012/m9sYK.jpg` (a resposta do passo 1)
+![material](../../../artefatos/2012/m9sYK.jpg)
+
+**Material:** `artefatos/2012/m9sYK.jpg` (a resposta do passo 1)
 
 O pato debocha: "Looks like you can't guess how to get the message out." Onde está a mensagem de verdade?
 

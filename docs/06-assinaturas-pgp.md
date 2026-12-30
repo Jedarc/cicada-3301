@@ -1,7 +1,7 @@
 # Assinaturas PGP
 
 ## Chave
-[`cicada-3301-public-key.asc`](../acervos/krisyotam/pgp/key/cicada-3301-public-key.asc)
+[`cicada-3301-public-key.asc`](../artefatos/pgp/key/cicada-3301-public-key.asc)
 
 ```
 rsa4096, criada em 2012-01-05
@@ -18,18 +18,18 @@ Blocos `PGP SIGNED MESSAGE` de arquivos de texto (até 3 MB, extensões `.asc .t
 |---|---|---|
 | Válida | 34 | De 2012-01-05 a 2017-04-04 |
 | Inválida (`BADSIG`) | 2 | Ambas em transcrições. Uma é o código de livro de 2013 sem a linha em branco (o original valida). A outra, em `people who didnt share their info.txt`, não se recuperou com correções de espaço: trate como não autenticada |
-| Outra chave / sem chave | 3 | Inclui uma [falsificação assumida de 2012](../acervos/cicada-solvers/2012/additional%20docs/signed%20messages/troll%20message%20from%20feb%2015%202012.txt) e o e-mail "vazado" de 2013 |
+| Outra chave / sem chave | 3 | Inclui uma [falsificação assumida de 2012](../artefatos/2012/falsificacao-troll.txt) e o e-mail "vazado" de 2013 |
 
 A assinatura cobre só o conteúdo entre os marcadores. Texto ao redor, no mesmo arquivo, não está autenticado.
 
 ## Refazer sem tocar no seu chaveiro
 ```bash
 export GNUPGHOME="$(mktemp -d)"
-gpg --import acervos/krisyotam/pgp/key/cicada-3301-public-key.asc
-for message in acervos/krisyotam/pgp/messages/*.asc; do
+gpg --import artefatos/pgp/key/cicada-3301-public-key.asc
+for message in artefatos/pgp/messages/*.asc; do
   echo "== $message"; gpg --verify "$message" 2>&1 | grep -E 'Good|BAD|made'
 done
 unset GNUPGHOME
 ```
 
-Os rótulos de alguns arquivos em `krisyotam/pgp/messages/` repetem a mesma mensagem com nomes diferentes (por exemplo, `onion-welcome`, `final-message` e `liber-primus-release` de 2014).
+Os rótulos de alguns arquivos em `artefatos/pgp/messages/` repetem a mesma mensagem com nomes diferentes (por exemplo, `onion-welcome`, `final-message` e `liber-primus-release` de 2014).

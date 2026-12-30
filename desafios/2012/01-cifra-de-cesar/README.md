@@ -1,6 +1,8 @@
 # 2012 / 1: a primeira imagem
 
-**Material:** `acervos/cicada-solvers/assets/2012/1CcV1.jpg`
+![material](../../../artefatos/2012/1CcV1.jpg)
+
+**Material:** `artefatos/2012/1CcV1.jpg`
 
 A imagem diz que há uma mensagem escondida nela. Encontre um endereço.
 
