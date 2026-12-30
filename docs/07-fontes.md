@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../README.md) · [Comece aqui](00-introducao.md) · [Desafios](../desafios/README.md) · [2012](01-2012.md) · [2013](02-2013.md) · [2014](03-2014.md) · [2015–2017](04-2015-2017.md) · [Liber Primus](05-liber-primus.md) · **Fontes**
+
+---
+
 # Fontes e contas
 
 ## Posts originais
@@ -119,3 +124,6 @@ Não testados; a maioria está morta. Use o link "arquivo" (Wayback Machine). En
 
 ### 2017
 - <https://pastebin.com/yEiTHhvF> ([arquivo](https://web.archive.org/web/2/https://pastebin.com/yEiTHhvF))
+
+---
+[← Assinaturas PGP](06-assinaturas-pgp.md) · [O CD de 2013 →](08-iso-2013.md)

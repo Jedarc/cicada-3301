@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../README.md) · [Comece aqui](../docs/00-introducao.md) · **Desafios** · [2012](../docs/01-2012.md) · [2013](../docs/02-2013.md) · [2014](../docs/03-2014.md) · [2015–2017](../docs/04-2015-2017.md) · [Liber Primus](../docs/05-liber-primus.md) · [Fontes](../docs/07-fontes.md)
+
+---
+
 # Os desafios
 
 Aqui você refaz o caminho dos participantes de 2012, na mesma ordem e com as mesmas pistas. Cada passo entrega o que o próximo precisa.
@@ -18,3 +23,6 @@ Aqui você refaz o caminho dos participantes de 2012, na mesma ordem e com as me
 Antes de começar: [prepare o ambiente](../docs/00-introducao.md#como-jogar). Os comandos rodam sempre a partir da raiz do repositório, e o que você extrair vai para a pasta `saida/`.
 
 A solução de cada passo refaz o que precisar dos anteriores, então dá para parar e voltar depois.
+
+---
+[Começar o passo 1 →](2012/01-cifra-de-cesar/README.md)

@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../../../README.md) · [Comece aqui](../../../docs/00-introducao.md) · [Desafios](../../README.md) · [2012](../../../docs/01-2012.md) · [2013](../../../docs/02-2013.md) · [2014](../../../docs/03-2014.md) · [2015–2017](../../../docs/04-2015-2017.md) · [Liber Primus](../../../docs/05-liber-primus.md) · [Fontes](../../../docs/07-fontes.md)
+
+---
+
 # 2012 / 1: a primeira imagem
 
 [Desafios](../../README.md) · passo 1 de 4 · Fácil
@@ -45,3 +50,6 @@ Quem assina a frase é um imperador romano. Que cifra leva o nome da família de
 Você deve reconhecer o começo de um endereço de um site de hospedagem de imagens. Símbolos como `>` e `3` também foram deslocados.
 
 [Ver solução](SOLUCAO.md) · [Próximo passo](../02-outguess/README.md)
+
+---
+Na história: [o que aconteceu em 2012](../../../docs/01-2012.md) (**conta as respostas**)

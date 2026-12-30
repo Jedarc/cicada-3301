@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../../../README.md) · [Comece aqui](../../../docs/00-introducao.md) · [Desafios](../../README.md) · [2012](../../../docs/01-2012.md) · [2013](../../../docs/02-2013.md) · [2014](../../../docs/03-2014.md) · [2015–2017](../../../docs/04-2015-2017.md) · [Liber Primus](../../../docs/05-liber-primus.md) · [Fontes](../../../docs/07-fontes.md)
+
+---
+
 # 2012 / 4: o Mabinogion
 
 [Desafios](../../README.md) · passo 4 de 4 · Média
@@ -50,3 +55,6 @@ O começo faz sentido e o fim vira lixo? A chave está certa. Olhe os espaços d
 A mensagem é em inglês, começa com "Call us" e soletra os algarismos um a um.
 
 [Ver solução](SOLUCAO.md) · [Passo anterior](../03-chave-do-subreddit/README.md) · Depois: [o que veio a seguir na história](../../../docs/01-2012.md)
+
+---
+Na história: [o que aconteceu em 2012](../../../docs/01-2012.md) (**conta as respostas**)

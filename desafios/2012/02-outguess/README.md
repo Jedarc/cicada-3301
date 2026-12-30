@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../../../README.md) · [Comece aqui](../../../docs/00-introducao.md) · [Desafios](../../README.md) · [2012](../../../docs/01-2012.md) · [2013](../../../docs/02-2013.md) · [2014](../../../docs/03-2014.md) · [2015–2017](../../../docs/04-2015-2017.md) · [Liber Primus](../../../docs/05-liber-primus.md) · [Fontes](../../../docs/07-fontes.md)
+
+---
+
 # 2012 / 2: o pato
 
 [Desafios](../../README.md) · passo 2 de 4 · Fácil
@@ -35,3 +40,6 @@ OutGuess é o nome do programa. O pato é um desvio, como ele mesmo diz. Qual ou
 O arquivo em `saida/` é legível, menciona um "book code" e termina assinado por `3301`. **Guarde-o:** você vai precisar da lista de números no passo 4.
 
 [Ver solução](SOLUCAO.md) · [Passo anterior](../01-cifra-de-cesar/README.md) · [Próximo passo](../03-chave-do-subreddit/README.md)
+
+---
+Na história: [o que aconteceu em 2012](../../../docs/01-2012.md) (**conta as respostas**)

@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../README.md) · [Comece aqui](00-introducao.md) · [Desafios](../desafios/README.md) · [2012](01-2012.md) · [2013](02-2013.md) · [2014](03-2014.md) · [2015–2017](04-2015-2017.md) · **Liber Primus** · [Fontes](07-fontes.md)
+
+---
+
 # Liber Primus
 
 ## Onde está
@@ -38,3 +43,6 @@ São 512 bits. O algoritmo não é informado, e a página nunca foi encontrada.
 - O texto cifrado das páginas não resolvidas é estatisticamente quase uniforme, com pouquíssimas runas repetidas em sequência. Isso aponta para cifra de fluxo longa ou autokey, não Vigenère de chave curta. Análise de frequência sozinha não vai render.
 - Hipóteses baratas de automatizar: fluxos derivados de primos e totiente com deslocamentos e reinícios por seção; crib dragging com o vocabulário das páginas resolvidas.
 - A comunidade já tentou muita coisa em força bruta. Registre o que testar, para não repetir.
+
+---
+[← 2015–2017](04-2015-2017.md) · [Assinaturas PGP →](06-assinaturas-pgp.md)

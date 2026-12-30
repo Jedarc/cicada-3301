@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../../../README.md) · [Comece aqui](../../../docs/00-introducao.md) · [Desafios](../../README.md) · [2012](../../../docs/01-2012.md) · [2013](../../../docs/02-2013.md) · [2014](../../../docs/03-2014.md) · [2015–2017](../../../docs/04-2015-2017.md) · [Liber Primus](../../../docs/05-liber-primus.md) · [Fontes](../../../docs/07-fontes.md)
+
+---
+
 # Solução
 
 ```bash
@@ -18,3 +23,6 @@ python3 -c "print(''.join(chr(ord(character) - 4) for character in 'lxxt>33m2mqk
 ```
 
 O endereço está morto; a imagem é `artefatos/2012/m9sYK.jpg`.
+
+---
+[← Voltar ao desafio](README.md) · [Próximo desafio →](../02-outguess/README.md)

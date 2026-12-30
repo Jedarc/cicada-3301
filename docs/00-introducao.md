@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../README.md) · **Comece aqui** · [Desafios](../desafios/README.md) · [2012](01-2012.md) · [2013](02-2013.md) · [2014](03-2014.md) · [2015–2017](04-2015-2017.md) · [Liber Primus](05-liber-primus.md) · [Fontes](07-fontes.md)
+
+---
+
 # Comece aqui
 
 ## A história em um minuto
@@ -38,3 +43,6 @@ Siga [2012](01-2012.md), [2013](02-2013.md), [2014](03-2014.md), [2015 a 2017](0
 ## Segurança
 - Não visite os endereços `.onion`, os sites nem ligue para os telefones citados. Os originais saíram do ar; o que responder hoje é de outra pessoa.
 - Para conhecer o CD de 2013, use o [boot isolado](08-iso-2013.md).
+
+---
+[2012 →](01-2012.md)

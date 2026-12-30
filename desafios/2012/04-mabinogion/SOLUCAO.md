@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../../../README.md) · [Comece aqui](../../../docs/00-introducao.md) · [Desafios](../../README.md) · [2012](../../../docs/01-2012.md) · [2013](../../../docs/02-2013.md) · [2014](../../../docs/03-2014.md) · [2015–2017](../../../docs/04-2015-2017.md) · [Liber Primus](../../../docs/05-liber-primus.md) · [Fontes](../../../docs/07-fontes.md)
+
+---
+
 # Solução
 
 ```bash
@@ -18,3 +23,6 @@ O texto começa com "King Arthur was at Caerlleon upon Usk". O código devolve:
 Telefone: **(214) 390-9608**. A linha foi desativada em 2012; não ligue, hoje pode ser de outra pessoa.
 
 A gravação que atendia está em `artefatos/2012/03/answering_machine_2143909608.mp3`. Ela é o começo do próximo passo.
+
+---
+[← Voltar ao desafio](README.md) · [Ver o resto da história →](../../../docs/01-2012.md)

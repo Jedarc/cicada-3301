@@ -1,3 +1,8 @@
+<!-- navegação -->
+[Início](../README.md) · [Comece aqui](00-introducao.md) · [Desafios](../desafios/README.md) · [2012](01-2012.md) · [2013](02-2013.md) · [2014](03-2014.md) · [2015–2017](04-2015-2017.md) · [Liber Primus](05-liber-primus.md) · [Fontes](07-fontes.md)
+
+---
+
 # Assinaturas PGP
 
 ## Chave
@@ -33,3 +38,6 @@ unset GNUPGHOME
 ```
 
 Os rótulos de alguns arquivos em `artefatos/pgp/messages/` repetem a mesma mensagem com nomes diferentes (por exemplo, `onion-welcome`, `final-message` e `liber-primus-release` de 2014).
+
+---
+[← Liber Primus](05-liber-primus.md) · [Fontes →](07-fontes.md)
