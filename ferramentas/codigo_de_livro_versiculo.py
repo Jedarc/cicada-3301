@@ -14,9 +14,9 @@ import sys
 def main() -> None:
     if len(sys.argv) != 3:
         sys.exit(__doc__)
-    book_lines = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8").splitlines()  # NOSONAR: ler o arquivo que o usuário indica é o propósito
+    book_lines = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8").splitlines()
     verses = dict(line.split("\t", 1) for line in book_lines if "\t" in line)
-    code = pathlib.Path(sys.argv[2]).read_text(encoding="utf-8", errors="replace")  # NOSONAR: ler o arquivo que o usuário indica é o propósito
+    code = pathlib.Path(sys.argv[2]).read_text(encoding="utf-8", errors="replace")
     message = []
     for chapter, verse, position, literal in re.findall(
             r"^(?:([IVX]+):(\d+):(\d+)|(\d))[ \t\r]*$", code, re.MULTILINE):

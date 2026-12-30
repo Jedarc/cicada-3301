@@ -28,7 +28,7 @@ def main() -> None:
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     key = [int(value) for value in sys.argv[2].split(",")]
-    for line in pathlib.Path(sys.argv[1]).read_text(encoding="utf-8", errors="replace").splitlines():  # NOSONAR: ler o arquivo que o usuário indica é o propósito
+    for line in pathlib.Path(sys.argv[1]).read_text(encoding="utf-8", errors="replace").splitlines():
         print(decipher_line(line, key))
 
 

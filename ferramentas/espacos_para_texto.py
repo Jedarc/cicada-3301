@@ -11,7 +11,7 @@ import sys
 def main() -> None:
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    message = pathlib.Path(sys.argv[1]).read_bytes().decode("utf-8", errors="replace")  # NOSONAR: ler o arquivo que o usuário indica é o propósito
+    message = pathlib.Path(sys.argv[1]).read_bytes().decode("utf-8", errors="replace")
     _, found_header, after_header = message.partition("Hash: ")
     body, found_signature, _ = after_header.partition("-----BEGIN PGP SIGNATURE")
     if not found_header or not found_signature:
