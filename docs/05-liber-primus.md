@@ -9,7 +9,7 @@
 - [75 páginas, 00 a 74](../artefatos/liber-primus/paginas/). O bloco final, 17 a 74, é numerado de 0 a 57 em algumas fontes
 - [Transcrição mestre em runas](../artefatos/liber-primus/transcricao-runas.txt)
 - [Texto claro conhecido](../artefatos/liber-primus/texto-claro.txt)
-- [Texto claro em português](05-liber-primus-traduzido.md) (tradução nossa, não oficial)
+- [Texto claro em português](../artefatos/liber-primus/texto-claro-pt.txt) (tradução nossa, não oficial: para resolver, use o inglês, porque gematria e chaves não sobrevivem à tradução)
 
 ![página 00, o aviso](../artefatos/liber-primus/paginas/00.jpg)
 
