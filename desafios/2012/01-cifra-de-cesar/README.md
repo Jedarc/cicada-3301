@@ -1,14 +1,34 @@
 # 2012 / 1: a primeira imagem
 
-![material](../../../artefatos/2012/1CcV1.jpg)
+[Desafios](../../README.md) · passo 1 de 4 · Fácil
 
-**Material:** `artefatos/2012/1CcV1.jpg`
+![a imagem postada no 4chan](../../../artefatos/2012/1CcV1.jpg)
 
-A imagem diz que há uma mensagem escondida nela. Encontre um endereço.
+## Onde estamos
+Janeiro de 2012. Esta imagem aparece no 4chan, um fórum de postagens anônimas, sem explicação. Ela diz: *"Procuramos pessoas altamente inteligentes. Para encontrá-las, criamos um teste. Há uma mensagem escondida nesta imagem. Encontre-a, e ela o levará ao caminho até nós."*
 
+## Sua missão
+Achar a mensagem escondida. **A resposta é um endereço de internet.**
+
+## O que você tem
+- [`artefatos/2012/1CcV1.jpg`](../../../artefatos/2012/1CcV1.jpg), a própria imagem.
+
+## Para entender
+Um arquivo `.jpg` é uma sequência de bytes. O visualizador desenha a parte que descreve a imagem e ignora o resto, então dá para anexar texto ali sem mudar nada na tela. Você pode ler os bytes como texto:
+
+```bash
+tail -c 200 artefatos/2012/1CcV1.jpg    # mostra os últimos 200 bytes
+```
+
+O que aparecer pode não ser legível de cara.
+
+## Ferramentas
+`python3 ferramentas/cifra_de_cesar.py 'texto' [deslocamento]`
+
+## Dicas
 <details><summary>Dica 1</summary>
 
-Uma imagem é só um arquivo. Olhe o fim dele como texto: `tail -c 200 imagem.jpg`
+Olhe o final do arquivo. Há uma frase atribuída a alguém.
 </details>
 
 <details><summary>Dica 2</summary>
@@ -18,7 +38,10 @@ Quem assina a frase é um imperador romano. Que cifra leva o nome da família de
 
 <details><summary>Dica 3</summary>
 
-"Claudius" foi o quarto imperador. `python3 ferramentas/cifra_de_cesar.py 'texto'` lista os 26 deslocamentos.
+"Claudius" foi o quarto imperador. O número importa. Sem o deslocamento, a ferramenta lista os 26 possíveis.
 </details>
 
-Conferir: [SOLUCAO.md](SOLUCAO.md) · Próximo: [passo 2](../02-outguess/README.md)
+## Acertou?
+Você deve reconhecer o começo de um endereço de um site de hospedagem de imagens. Símbolos como `>` e `3` também foram deslocados.
+
+[Ver solução](SOLUCAO.md) · [Próximo passo](../02-outguess/README.md)

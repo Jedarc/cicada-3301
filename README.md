@@ -9,6 +9,8 @@ Em 2012, uma imagem anônima na internet convidou "pessoas altamente inteligente
 ## Para jogar
 Precisa de `git`, `python3`, `gpg` e Docker ou Podman. Rode os comandos a partir da raiz do repositório.
 
+Veja a [trilha dos desafios](desafios/README.md), com o que cada passo ensina e sua dificuldade.
+
 | Passo | Desafio |
 |---|---|
 | 2012 / 1 | [A primeira imagem](desafios/2012/01-cifra-de-cesar/README.md) |
