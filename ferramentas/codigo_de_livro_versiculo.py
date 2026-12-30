@@ -6,29 +6,30 @@ O livro tem um versículo por linha: "capítulo:versículo<TAB>texto".
 No código, um dígito sozinho na linha entra direto no resultado.
 A contagem começa em 1, ignora espaços e inclui pontuação.
 """
-import pathlib
 import re
-import sys
 
-from caminhos import caminho_dentro_da_pasta
+from linha_de_comando import read_arguments, read_text
+
+# Ou uma referência (capítulo:versículo, caractere) ou um dígito literal.
+REFERENCE_PATTERN = re.compile(r"^(?:([IVX]+:\d+):(\d+)|(\d))[ \t\r]*$", re.MULTILINE)
+
+
+def character_at(verse: str, position: int) -> str:
+    characters = verse.replace(" ", "")
+    return characters[position - 1] if 1 <= position <= len(characters) else "?"
+
+
+def decode(book: str, code: str) -> str:
+    verses = dict(line.split("\t", 1) for line in book.splitlines() if "\t" in line)
+    return "".join(
+        literal or character_at(verses.get(reference, ""), int(position))
+        for reference, position, literal in REFERENCE_PATTERN.findall(code)
+    )
 
 
 def main() -> None:
-    if len(sys.argv) != 3:
-        sys.exit(__doc__)
-    book_lines = pathlib.Path(caminho_dentro_da_pasta(sys.argv[1])).read_text(encoding="utf-8").splitlines()
-    verses = dict(line.split("\t", 1) for line in book_lines if "\t" in line)
-    code = pathlib.Path(caminho_dentro_da_pasta(sys.argv[2])).read_text(encoding="utf-8", errors="replace")
-    message = []
-    for chapter, verse, position, literal in re.findall(
-            r"^(?:([IVX]+):(\d+):(\d+)|(\d))[ \t\r]*$", code, re.MULTILINE):
-        if literal:
-            message.append(literal)
-            continue
-        characters = verses.get(f"{chapter}:{verse}", "").replace(" ", "")
-        index = int(position) - 1
-        message.append(characters[index] if 0 <= index < len(characters) else "?")
-    print("".join(message))
+    book_path, code_path = read_arguments(__doc__, 2)
+    print(decode(read_text(book_path), read_text(code_path)))
 
 
 if __name__ == "__main__":

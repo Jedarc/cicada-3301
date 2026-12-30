@@ -10,12 +10,8 @@ mkdir -p "$root_directory/saida"
 cat "$root_directory"/artefatos/2013/3301.iso.parte-* > "$iso_path"
 echo "$expected_hash  $iso_path" | sha256sum --check --quiet
 
-# Funciona com Docker ou Podman (force um deles com CONTAINER_ENGINE).
-container_engine="${CONTAINER_ENGINE:-$(command -v docker || command -v podman)}"
-user_namespace_options=()
-if "$container_engine" --version | grep -qi podman; then
-    user_namespace_options=(--userns=keep-id)
-fi
+# shellcheck source=motor_de_container.sh
+source "$root_directory/ferramentas/motor_de_container.sh"
 
 "$container_engine" build -q -t cicada-qemu "$root_directory/ferramentas/qemu" >/dev/null
 "$container_engine" run -it --rm "${user_namespace_options[@]}" --network none --read-only \

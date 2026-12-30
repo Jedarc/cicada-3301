@@ -4,27 +4,18 @@
 Uso: ferramentas/cifra_de_cesar.py 'texto cifrado' [deslocamento]
 Só letras são alteradas; o deslocamento positivo avança no alfabeto.
 """
-import string
-import sys
+from alfabeto import shift_letter
+from linha_de_comando import read_arguments
 
 
 def shift_text(text: str, shift: int) -> str:
-    result = []
-    for character in text:
-        for alphabet in (string.ascii_lowercase, string.ascii_uppercase):
-            if character in alphabet:
-                character = alphabet[(alphabet.index(character) + shift) % 26]
-                break
-        result.append(character)
-    return "".join(result)
+    return "".join(shift_letter(character, shift) for character in text)
 
 
 def main() -> None:
-    if len(sys.argv) not in (2, 3):
-        sys.exit(__doc__)
-    text = sys.argv[1]
-    if len(sys.argv) == 3:
-        print(shift_text(text, int(sys.argv[2])))
+    text, *requested_shift = read_arguments(__doc__, 1, 2)
+    if requested_shift:
+        print(shift_text(text, int(requested_shift[0])))
         return
     for shift in range(26):
         print(f"{shift:2d}  {shift_text(text, shift)}")

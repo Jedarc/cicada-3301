@@ -17,7 +17,8 @@ if gpg --batch --quiet --status-file "$GNUPGHOME/status" --output "$GNUPGHOME/si
     && grep -q "^\[GNUPG:\] VALIDSIG $fingerprint " "$GNUPGHOME/status"; then
     echo "VÁLIDA: assinada pela chave 7A35090F. Só o texto abaixo está autenticado:"
     echo "-----"
-    cat -v "$GNUPGHOME/signed.txt"
+    # cat -v neutraliza sequências de terminal; o CR do padrão Windows sai antes para não virar ^M.
+    tr -d '\r' < "$GNUPGHOME/signed.txt" | cat -v
 else
     echo "NÃO VERIFICADA: não atribua esta mensagem ao 3301"
     exit 1

@@ -11,12 +11,8 @@ mkdir -p "$output_directory"
 output_directory="$(realpath "$output_directory")"
 output_name="$(basename "$image_path").txt"
 
-# Funciona com Docker ou Podman (force um deles com CONTAINER_ENGINE).
-container_engine="${CONTAINER_ENGINE:-$(command -v docker || command -v podman)}"
-user_namespace_options=()
-if "$container_engine" --version | grep -qi podman; then
-    user_namespace_options=(--userns=keep-id)
-fi
+# shellcheck source=motor_de_container.sh
+source "$tools_directory/motor_de_container.sh"
 
 "$container_engine" build -q -t cicada-outguess "$tools_directory/outguess" >/dev/null
 "$container_engine" run --rm "${user_namespace_options[@]}" --network none --read-only --cap-drop ALL --security-opt no-new-privileges \
