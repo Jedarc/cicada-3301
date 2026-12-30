@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Extrai a mensagem escondida numa imagem com OutGuess, em container descartável e sem rede.
+# Uso: ferramentas/extrair_outguess.sh imagem.jpg  (resultado em saida/imagem.jpg.txt)
+set -euo pipefail
+
+[ "$#" -eq 1 ] || { echo "uso: $0 imagem.jpg" >&2; exit 2; }
+image_path="$(realpath -e "$1")"
+tools_directory="$(cd "$(dirname "$0")" && pwd)"
+output_directory="$tools_directory/../saida"
+mkdir -p "$output_directory"
+output_directory="$(realpath "$output_directory")"
+output_name="$(basename "$image_path").txt"
+
+docker build -q -t cicada-outguess "$tools_directory/outguess" >/dev/null
+docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges \
+    --memory 512m --pids-limit 64 --user "$(id -u):$(id -g)" \
+    -v "$image_path:/input/image.jpg:ro" -v "$output_directory:/output" \
+    cicada-outguess outguess -r /input/image.jpg "/output/$output_name"
+
+echo "Extraído em saida/$output_name"
