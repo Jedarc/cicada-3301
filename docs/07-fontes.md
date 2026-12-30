@@ -1,5 +1,31 @@
 # Fontes e contas
 
+## Posts originais
+Os originais saíram do ar ou bloqueiam acesso automático. "Cópia" é a captura na Wayback Machine (a existência foi conferida em 30/12/2026, não o conteúdo de cada uma; capturas do Twitter podem vir sem o texto). "Texto salvo" é a thread guardada pelo acervo cicada-solvers.
+
+| Ano | O quê | Onde ler |
+|---|---|---|
+| 2012 | Subreddit `a2e7j6ic78h0j` | [cópia](https://web.archive.org/web/20260710103516/https://reddit.com/r/a2e7j6ic78h0j/) |
+| 2012 | Pastebin: poema com código de livro | [cópia](https://web.archive.org/web/20240121212002/https://pastebin.com/r5L2YrXK) |
+| 2013 | 4chan, thread de 4 de janeiro | [texto salvo](https://github.com/cicada-solvers/The-Complete-Cicada3301-Archive/blob/8300e9a242257934c91fcc4fc315b70632c25e01/2013/additional%20docs/4chan%20threads/4chan%20thread%20from%20dec-2-13.txt) |
+| 2013 | 4chan /x/, thread 11747228 | [texto salvo](https://github.com/cicada-solvers/The-Complete-Cicada3301-Archive/blob/8300e9a242257934c91fcc4fc315b70632c25e01/2013/additional%20docs/4chan%20threads/cicada%203301%202013%20%204chan%20x%20thread.txt) |
+| 2013 | 4chan /b/, primeira thread de 5 de janeiro | [texto salvo](https://github.com/cicada-solvers/The-Complete-Cicada3301-Archive/blob/8300e9a242257934c91fcc4fc315b70632c25e01/2013/additional%20docs/4chan%20threads/cicada%203301%202013%204chan%20first%20b%20thread.txt) |
+| 2013 | 4chan /b/, segunda thread de 5 de janeiro | [texto salvo](https://github.com/cicada-solvers/The-Complete-Cicada3301-Archive/blob/8300e9a242257934c91fcc4fc315b70632c25e01/2013/additional%20docs/4chan%20threads/cicada%203301%202013%204chan%20second%20b%20thread.txt) |
+| 2013 | Pastebin: código de livro assinado | [cópia](https://web.archive.org/web/20240124140325/https://pastebin.com/C5G2fNPR) |
+| 2014 | Tweet que abre a rodada | [cópia](https://web.archive.org/web/20250528114228/https://twitter.com/1231507051321/status/420087183957966849) |
+| 2014 | 4plebs /x/, thread 14120949 | [cópia](https://web.archive.org/web/20241215084106/https://archive.4plebs.org/x/thread/14120949/) |
+| 2014 | 4plebs /x/, thread 14547165 | [cópia](https://web.archive.org/web/20260529091255/https://archive.4plebs.org/x/thread/14547165/) |
+| 2015 | Tweet sobre a Planned Parenthood | [cópia](https://web.archive.org/web/20241219135725/https://twitter.com/1231507051321/status/625902337266204673) |
+| 2015 | Pastebin: a negativa assinada | [cópia](https://web.archive.org/web/20260803215127/https://pastebin.com/smRatr3D) |
+| 2016 | Tweet com a imagem | [cópia](https://web.archive.org/web/20241219105252/https://twitter.com/1231507051321/status/684596461628223488) |
+| 2017 | Pastebin: última mensagem | [cópia](https://web.archive.org/web/20260531015027/https://pastebin.com/yEiTHhvF) |
+| 2017 | 4plebs /x/, thread 18491379 | [cópia](https://web.archive.org/web/20241209045038/https://archive.4plebs.org/x/thread/18491379/) |
+| 2017 | 4plebs /x/, thread 18951995 | [cópia](https://web.archive.org/web/20250818175444/https://archive.4plebs.org/x/thread/18951995/) |
+
+Perfil: [@1231507051321](https://web.archive.org/web/20250804221528/https://twitter.com/1231507051321).
+
+**Não encontrei** a thread original de 2012 no 4chan. Threads de fórum têm posts anônimos e de imitadores: só vale o que tem assinatura PGP.
+
 ## Contas e identidades citadas
 | Identidade | Papel | Autenticidade |
 |---|---|---|
