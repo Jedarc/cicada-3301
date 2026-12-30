@@ -1,0 +1,6 @@
+# Material de terceiros: baixado por ferramentas/baixar_acervos.sh, nunca versionado
+acervos/
+
+# Saídas das suas tentativas
+saida/
+__pycache__/
