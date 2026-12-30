@@ -3,7 +3,7 @@
 # Uso: ferramentas/extrair_outguess.sh imagem.jpg  (resultado em saida/imagem.jpg.txt)
 set -euo pipefail
 
-[ "$#" -eq 1 ] || { echo "uso: $0 imagem.jpg" >&2; exit 2; }
+[[ "$#" -eq 1 ]] || { echo "uso: $0 imagem.jpg" >&2; exit 2; }
 image_path="$(realpath -e "$1")"
 tools_directory="$(cd "$(dirname "$0")" && pwd)"
 output_directory="$tools_directory/../saida"

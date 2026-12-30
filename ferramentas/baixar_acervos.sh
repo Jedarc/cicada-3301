@@ -10,7 +10,7 @@ fetch_archive() {
     local name="$1" url="$2" commit="$3"
     shift 3
     local target="$archives_directory/$name"
-    if [ -d "$target" ]; then
+    if [[ -d "$target" ]]; then
         echo "== $name: já existe, mantido"
         return
     fi
@@ -19,7 +19,7 @@ fetch_archive() {
     git -C "$target" config core.symlinks false
     git -C "$target" config core.hooksPath /dev/null
     git -C "$target" remote add origin "$url"
-    if [ "$#" -gt 0 ]; then
+    if [[ "$#" -gt 0 ]]; then
         git -C "$target" sparse-checkout set --cone "$@"
     fi
     git -C "$target" fetch -q --depth 1 --filter=blob:none origin "$commit"
