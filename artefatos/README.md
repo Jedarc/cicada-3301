@@ -20,3 +20,6 @@ Os direitos do material pertencem a seus autores. Ele está aqui para estudo, se
 
 ## Cópias removidas
 Vários arquivos foram publicados em mais de uma etapa. Guardamos um só; [`duplicados.txt`](duplicados.txt) diz onde cada um estava. Páginas HTML originais de 2014 que citam imagens na própria pasta podem não exibi-las.
+
+## Ouvir os áudios
+O GitHub não toca MP3. Use a [página de áudios](https://jedarc.github.io/cicada-3301/) para ouvir sem baixar.

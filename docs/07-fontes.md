@@ -61,7 +61,7 @@ Não testados; a maioria está morta. Use o link "arquivo" (Wayback Machine). En
 - <http://i.imgur.com/KXLOP.jpg> ([arquivo](https://web.archive.org/web/2/http://i.imgur.com/KXLOP.jpg)) · cópia no repositório: [`KXLOP.jpg`](../artefatos/2012/KXLOP.jpg)
 - <http://i.imgur.com/8D7hN.jpg> ([arquivo](https://web.archive.org/web/2/http://i.imgur.com/8D7hN.jpg)) · cópia no repositório: [`8D7hN.jpg`](../artefatos/2012/8D7hN.jpg)
 - <https://en.wikipedia.org/wiki/Autostereogram> ([arquivo](https://web.archive.org/web/2/https://en.wikipedia.org/wiki/Autostereogram))
-- <http://www.youtube.com/watch?v=k24ZrFR2IUQ> ([arquivo](https://web.archive.org/web/2/http://www.youtube.com/watch?v=k24ZrFR2IUQ)) · cópia no repositório: [`answering_machine_2143909608.mp3`](../artefatos/2012/03/answering_machine_2143909608.mp3)
+- <http://www.youtube.com/watch?v=k24ZrFR2IUQ> ([arquivo](https://web.archive.org/web/2/http://www.youtube.com/watch?v=k24ZrFR2IUQ)) · cópia no repositório: [`answering_machine_2143909608.mp3`](../artefatos/2012/03/answering_machine_2143909608.mp3) [Ouvir no navegador](https://jedarc.github.io/cicada-3301/#telefone).
 - <http://845145127.com/> ([arquivo](https://web.archive.org/web/2/http://845145127.com/))
 - <http://845145127.com/cicada.jpg> ([arquivo](https://web.archive.org/web/2/http://845145127.com/cicada.jpg)) · cópia no repositório: [`cicada.jpg`](../artefatos/2012/cicada.jpg)
 - <http://www.goetgheluck.com/Tosena-splendida--Cigale_4218_51_42_RGP_2.html> ([arquivo](https://web.archive.org/web/2/http://www.goetgheluck.com/Tosena-splendida--Cigale_4218_51_42_RGP_2.html))

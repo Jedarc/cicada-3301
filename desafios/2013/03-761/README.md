@@ -10,7 +10,7 @@ Transformar os tweets e a música em uma coisa só. **A resposta é uma imagem.*
 
 ## O que você tem
 - [`artefatos/2013/twitter.txt`](../../../artefatos/2013/twitter.txt), os tweets reunidos.
-- [`artefatos/2013/761.MP3`](../../../artefatos/2013/761.MP3), a música do CD.
+- [`artefatos/2013/761.MP3`](../../../artefatos/2013/761.MP3), a música do CD. [Ouvir no navegador](https://jedarc.github.io/cicada-3301/#instar).
 
 ## Para entender
 Cada linha é um pedaço de **hexdump**: a posição (antes dos dois-pontos) e os bytes naquela posição, escritos em base 16. Juntando os pedaços na ordem, forma-se um arquivo, mas ele parece lixo.
