@@ -14,4 +14,4 @@ TO BELIEVE TRUTH IS TO DESTROY POSSIBILITY Q4UTGDI2N4M4UIM59133
 O fim é o próximo endereço `.onion`, que está morto; não o visite. Dali em diante o caminho exigia manter um serviço próprio na rede Tor, o que não dá para refazer aqui: veja [a história de 2014](../../../docs/03-2014.md).
 
 ---
-[← Voltar ao desafio](README.md) · [Liber Primus →](../../../docs/05-liber-primus.md)
+[← Voltar ao desafio](README.md) · [Desafios do Liber Primus →](../../liber-primus/01-alfabeto/README.md)

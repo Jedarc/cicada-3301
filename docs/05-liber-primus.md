@@ -2,6 +2,9 @@
 
 # Liber Primus
 
+## Quer resolver em vez de ler?
+[Desafios do Liber Primus](../desafios/README.md#liber-primus): das primeiras runas até as páginas que ninguém decifrou. O resto desta página conta as soluções.
+
 ## Onde está
 - [75 páginas, 00 a 74](../artefatos/liber-primus/paginas/). O bloco final, 17 a 74, é numerado de 0 a 57 em algumas fontes
 - [Transcrição mestre em runas](../artefatos/liber-primus/transcricao-runas.txt)

@@ -31,6 +31,15 @@ Várias pistas vêm assinadas: veja [como validar uma assinatura PGP](../docs/06
 | 4 | [O que há entre as imagens](2014/04-quadrado-magico/README.md) | Dados escondidos depois do fim de um arquivo | Média | `xxd` |
 | 5 | [Para quem ficou para trás](2014/05-pagina-cifrada/README.md) | Transposição de colunas | Média | Docker ou Podman, `python3` |
 
+## Liber Primus
+| Passo | Desafio | Você vai aprender | Dificuldade | Precisa de |
+|---|---|---|---|---|
+| 1 | [O alfabeto](liber-primus/01-alfabeto/README.md) | Ler as runas | Fácil | `python3` |
+| 2 | [O alfabeto ao contrário](liber-primus/02-atbash/README.md) | Atbash e deslocamento | Fácil | `python3` |
+| 3 | [A palavra-chave](liber-primus/03-vigenere/README.md) | Vigenère e palpite de texto | Difícil | `python3` |
+| 4 | [Os primos são sagrados](liber-primus/04-primos/README.md) | Cifra de fluxo e totiente | Difícil | `python3` |
+| 5 | [Onde ninguém chegou](liber-primus/05-sem-solucao/README.md) | Estatística e hipóteses | Em aberto | `python3` |
+
 ## Como cada página funciona
 - **Onde estamos:** o que aconteceu até ali.
 - **Sua missão:** o que descobrir e que cara a resposta tem.

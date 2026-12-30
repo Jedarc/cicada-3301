@@ -6,6 +6,7 @@ Exemplos:
   ferramentas/runas.py --trecho 0 --atbash
   ferramentas/runas.py --trecho 4 --chave DIVINITY --f-em-claro 2,5
   ferramentas/runas.py --texto "ᚱ-ᛝᚱᚪᛗᚹ" --deslocamento 3
+  ferramentas/runas.py --trecho 1 --palpite "WELCOME"
 
 Os trechos são as divisões "$" da transcrição, numeradas a partir de 0.
 """
@@ -89,6 +90,13 @@ def decipher(section: str, atbash: bool = False, shift: int = 0, key: str | None
     return re.sub(r"\n\s*\n+", "\n", "".join(output)).strip()
 
 
+def recover_key(section: str, guess: str) -> str:
+    """Devolve a chave que faria o começo do trecho decifrar para o texto adivinhado."""
+    cipher_values = [RUNES.index(rune) for rune in runes_in(section)]
+    return "".join(LETTERS[(cipher - plain) % len(RUNES)]
+                   for cipher, plain in zip(cipher_values, key_values("".join(guess.split()))))
+
+
 def parse_arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     source = parser.add_mutually_exclusive_group(required=True)
@@ -101,6 +109,7 @@ def parse_arguments() -> argparse.Namespace:
     subtraction.add_argument("--chave", help="Vigenère: subtrai a chave, repetida")
     subtraction.add_argument("--primos", action="store_true", help="subtrai primo - 1, um primo por runa")
     parser.add_argument("--f-em-claro", default="", help="quais runas F (1ª, 2ª...) não são cifradas, ex.: 2,5")
+    parser.add_argument("--palpite", help="texto que você acha que abre o trecho: mostra a chave que isso exigiria")
     return parser.parse_args()
 
 
@@ -125,6 +134,9 @@ def main() -> None:
     section = arguments.texto
     if section is None:
         section = section_by_number(sections, arguments.trecho)
+    if arguments.palpite:
+        print(recover_key(section, arguments.palpite))
+        return
     clear_f = frozenset(int(position) for position in arguments.f_em_claro.split(",") if position.strip())
     print(decipher(section, arguments.atbash, arguments.deslocamento, arguments.chave, arguments.primos, clear_f))
 

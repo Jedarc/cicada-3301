@@ -39,4 +39,4 @@ A frase começa com `TOBELIEVE`.
 ## Acertou?
 A frase fala sobre acreditar e destruir possibilidades.
 
-[Ver solução](SOLUCAO.md) · [Passo anterior](../04-quadrado-magico/README.md) · Depois: [o Liber Primus](../../../docs/05-liber-primus.md)
+[Ver solução](SOLUCAO.md) · [Passo anterior](../04-quadrado-magico/README.md) · Depois: [o Liber Primus](../../liber-primus/01-alfabeto/README.md)

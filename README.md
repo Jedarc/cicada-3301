@@ -28,6 +28,11 @@ Veja a [trilha dos desafios](desafios/README.md), com o que cada passo ensina e 
 | 2014 / 3 | [Paciência é uma virtude](desafios/2014/03-paciencia/README.md) |
 | 2014 / 4 | [O que há entre as imagens](desafios/2014/04-quadrado-magico/README.md) |
 | 2014 / 5 | [Para quem ficou para trás](desafios/2014/05-pagina-cifrada/README.md) |
+| Liber Primus / 1 | [O alfabeto](desafios/liber-primus/01-alfabeto/README.md) |
+| Liber Primus / 2 | [O alfabeto ao contrário](desafios/liber-primus/02-atbash/README.md) |
+| Liber Primus / 3 | [A palavra-chave](desafios/liber-primus/03-vigenere/README.md) |
+| Liber Primus / 4 | [Os primos são sagrados](desafios/liber-primus/04-primos/README.md) |
+| Liber Primus / 5 | [Onde ninguém chegou](desafios/liber-primus/05-sem-solucao/README.md) |
 
 **Aviso de spoiler:** tudo abaixo conta as soluções.
 
