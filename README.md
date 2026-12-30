@@ -28,7 +28,7 @@ Precisa de `git`, `python3`, `gpg` e Docker ou Podman. Rode os comandos a partir
 7. [Fontes e contas](docs/07-fontes.md)
 8. [O CD de 2013: auditoria e boot seguro](docs/08-iso-2013.md)
 
-Walkthroughs completos em inglês: [2012](docs/walkthroughs/2012.md), [2013](docs/walkthroughs/2013.md), [2014](docs/walkthroughs/2014.md), [2016](docs/walkthroughs/2016.md).
+Walkthroughs completos: [2012](docs/walkthroughs/2012.md), [2013](docs/walkthroughs/2013.md), [2014](docs/walkthroughs/2014.md), [2016](docs/walkthroughs/2016.md).
 
 ## Material
 Tudo o que os desafios usam está em [`artefatos/`](artefatos/README.md). Os acervos completos da comunidade são opcionais: `ferramentas/baixar_acervos.sh` baixa cerca de 2 GB em `acervos/` (os arquivos grandes, em Git LFS, vêm só como ponteiros).
