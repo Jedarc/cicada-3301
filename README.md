@@ -19,6 +19,10 @@ Veja a [trilha dos desafios](desafios/README.md), com o que cada passo ensina e 
 | 2012 / 2 | [O pato](desafios/2012/02-outguess/README.md) |
 | 2012 / 3 | [A chave que estava na cara](desafios/2012/03-chave-do-subreddit/README.md) |
 | 2012 / 4 | [O Mabinogion](desafios/2012/04-mabinogion/README.md) |
+| 2013 / 1 | [O livro proibido](desafios/2013/01-livro-proibido/README.md) |
+| 2013 / 2 | [O CD](desafios/2013/02-cd/README.md) |
+| 2013 / 3 | [Os tweets e a música](desafios/2013/03-761/README.md) |
+| 2013 / 4 | [A mensagem em branco](desafios/2013/04-espacos-em-branco/README.md) |
 
 **Aviso de spoiler:** tudo abaixo conta as soluções.
 

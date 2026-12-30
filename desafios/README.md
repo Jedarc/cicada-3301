@@ -2,14 +2,23 @@
 
 # Os desafios
 
-Aqui você refaz o caminho dos participantes de 2012, na mesma ordem e com as mesmas pistas. Cada passo entrega o que o próximo precisa.
+Aqui você refaz o caminho dos participantes, na mesma ordem e com as mesmas pistas. Cada passo entrega o que o próximo precisa. Comece por 2012.
 
+## 2012
 | Passo | Desafio | Você vai aprender | Dificuldade | Precisa de |
 |---|---|---|---|---|
 | 1 | [A primeira imagem](2012/01-cifra-de-cesar/README.md) | Arquivos escondem texto; cifra de César | Fácil | `python3` |
 | 2 | [O pato](2012/02-outguess/README.md) | Esteganografia | Fácil | Docker ou Podman |
 | 3 | [A chave que estava na cara](2012/03-chave-do-subreddit/README.md) | Assinatura digital; sistemas de numeração | Difícil | Docker ou Podman, `gpg` |
 | 4 | [O Mabinogion](2012/04-mabinogion/README.md) | Cifra com chave numérica; código de livro | Média | `python3` |
+
+## 2013
+| Passo | Desafio | Você vai aprender | Dificuldade | Precisa de |
+|---|---|---|---|---|
+| 1 | [O livro proibido](2013/01-livro-proibido/README.md) | Código de livro por capítulo e versículo | Média | Docker ou Podman, `python3` |
+| 2 | [O CD](2013/02-cd/README.md) | Máquina virtual e identificações de um MP3 | Fácil | Docker ou Podman, `ffmpeg` |
+| 3 | [Os tweets e a música](2013/03-761/README.md) | Hexdump e XOR | Difícil | `python3` |
+| 4 | [A mensagem em branco](2013/04-espacos-em-branco/README.md) | Binário e ASCII | Média | Docker ou Podman, `gpg`, `python3` |
 
 ## Como cada página funciona
 - **Onde estamos:** o que aconteceu até ali.
