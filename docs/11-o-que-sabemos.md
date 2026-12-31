@@ -31,7 +31,7 @@ Nas páginas fechadas, pelo menos **sozinhas**, estas ideias não servem:
 ## As duas marcas sem explicação
 **1. Quase não há runas repetidas.** Uma runa deveria aparecer duas vezes seguidas umas 446 vezes. Aparece 86. Alguma regra evita a repetição, e três explicações diferentes [combinam com os números](10-registro-de-testes.md#por-que-quase-não-há-runas-repetidas).
 
-**2. As frases curtas somam primos demais.** Troque cada runa pelo seu número primo e some a frase. Entre as 55 frases curtas ainda cifradas, 18 dão um número primo; o acaso daria 8. [Pode ser coincidência](10-registro-de-testes.md#o-excesso-nas-páginas-não-resolvidas).
+**2. As frases curtas somam primos demais.** Troque cada runa pelo seu número primo e some a frase. Entre as 58 frases curtas ainda cifradas, 18 dão um número primo; o acaso daria 9. [Pode ser coincidência](10-registro-de-testes.md#o-excesso-nas-páginas-não-resolvidas).
 
 A primeira é certa. A segunda é só um indício.
 
@@ -39,6 +39,7 @@ A primeira é certa. A segunda é só um indício.
 1. **O texto se lê sem esforço?** Palavras soltas aparecem até em sorteio. Desconfie se precisar "ajeitar" letras.
 2. **O mesmo método abre o trecho inteiro?** Uma regra diferente para cada palavra abre qualquer coisa.
 3. **As frases curtas somam primos?** Nas páginas lidas, cerca de 2 em cada 3 somam. Por acaso, seria 1 em cada 6.
+4. **Os apóstrofos fazem sentido?** Há [quatro nas páginas fechadas](10-registro-de-testes.md#sinais-que-faltam-na-transcrição). Em inglês, depois deles vem S, T, D ou M, como em *IT'S* e *DON'T*.
 
 Para o terceiro teste, salve o texto em inglês, uma frase por linha, dentro da pasta do repositório:
 

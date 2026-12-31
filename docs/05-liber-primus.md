@@ -7,7 +7,7 @@
 
 ## Onde está
 - [75 páginas, 00 a 74](../artefatos/liber-primus/paginas/). O bloco final, 17 a 74, é numerado de 0 a 57 em algumas fontes
-- [Transcrição mestre em runas](../artefatos/liber-primus/transcricao-runas.txt)
+- [Transcrição mestre em runas](../artefatos/liber-primus/transcricao-runas.txt), [conferida com as imagens](10-registro-de-testes.md#o-que-o-papel-mostra). Ela não traz as aspas e os apóstrofos
 - [Texto claro conhecido](../artefatos/liber-primus/texto-claro.txt)
 - [Texto claro em português](../artefatos/liber-primus/texto-claro-pt.txt) (tradução nossa, não oficial: para resolver, use o inglês, porque gematria e chaves não sobrevivem à tradução)
 

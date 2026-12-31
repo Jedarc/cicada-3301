@@ -23,8 +23,30 @@ Procurar uma chave é como testar chaves numa fechadura: se nenhuma abre, a culp
 | Primeira runa de cada linha | **fora do padrão** | normal |
 
 - **As repetidas são a única marca da cifra.** Alguma regra evita repetir a runa anterior. A comunidade conhece isso há anos.
-- **A primeira runa da linha é diagramação.** As runas largas não cabem no fim da linha e descem para a seguinte. Uma simulação só com a largura das letras dá o mesmo efeito. Sinal de que o texto foi cifrado antes de ser distribuído nas linhas.
+- **A primeira runa da linha é diagramação.** As runas largas não cabem no fim da linha e descem para a seguinte. Uma simulação só com a [largura exata das letras](#o-que-o-papel-mostra) dá o mesmo efeito (o desvio cai de z = 4,0 para −0,8). Sinal de que o texto foi cifrado antes de ser distribuído nas linhas.
 - **O F não segue a regra antiga.** Nas páginas resolvidas com chave, os 14 F do texto ficaram sem cifrar. Com essa regra, aqui haveria entre 660 e 830 F; há 458, o normal de um sorteio.
+
+## O que o papel mostra
+As imagens não guardam data, mas guardam o programa. As páginas **17 a 74** têm o mesmo perfil de cor, o do Ghostscript, que converte PDF em imagem. Ou seja: **saíram de um lote só**, provavelmente de um PDF. Nesse lote estão as páginas fechadas e também a 73 e a 74, que já foram lidas. O arquivo não separa um grupo do outro.
+
+Em um PDF, cada runa ocupa sempre a mesma largura. Com isso, um leitor nosso releu as linhas direto da imagem, com erro típico de 0,3 pixel:
+
+| Pergunta | Resposta |
+|---|---|
+| A transcrição está certa? | **sim**: 555 das 594 linhas fechadas (12.225 runas) conferem, sem nenhuma runa trocada. As outras 39 ficam sobre desenhos e não foram lidas |
+| Há sinais invisíveis entre as runas? | nenhum deixou espaço sobrando nessas linhas |
+| A quebra de linha esconde algo? | não: o programa enche a linha e quebra. Primeiras e últimas runas não foram escolhidas |
+
+### Sinais que faltam na transcrição
+O papel tem aspas e apóstrofos que a [nossa transcrição](../artefatos/liber-primus/transcricao-runas.txt) não traz. A [comunidade já os conhecia](https://uncovering-cicada.fandom.com/wiki/Liber_Primus_Unsolved_Pages).
+
+| Sinal | Onde, nas páginas fechadas (página/linha) |
+|---|---|
+| Apóstrofo | 21/8 `ᛗᛉᛁ'ᚹ`, 38/2 `ᚫᚩ'ᚣ`, 52/4 `ᛈᛖ'ᛏ`, 58/10 `ᛉᛚᛄ'ᚳ` |
+| Aspas, do começo ao fim | 23/10 a 24/1, 39/4 a 39/5, 57/4 a 57/5, 57/9 a 57/11, 59/3 a 59/6, 59/6 a 60/1, 70/3 a 70/6 |
+| Pontuação de frase anotada como simples separador | 22/5, 28/11, 55/2, 63/5 |
+
+**Por que importa:** na página 14, já lida, `ᚱᚹᚾ'ᛒ` é *DON'T*. Se o texto for em inglês, a runa depois do apóstrofo deve ser S, T, D ou M. Quem achar uma solução precisa acertar as quatro. Uma chave errada acerta todas por acaso 1 vez em cada 2.800.
 
 ## Já avaliamos todos os tipos de cifra?
 Não, e ninguém consegue: sempre dá para inventar mais uma. Mas muitas famílias deixam uma marca que não depende da chave. Se a marca não está nas páginas, a família inteira sai de uma vez.
@@ -164,7 +186,7 @@ Outra pessoa já tinha [notado](https://github.com/dbourdeau/cyphersolver/issues
 | As runas repetidas caem mais nelas? | não dá para dizer: são só 2 |
 
 - **A favor:** o acaso daria 18 ou mais em menos de 1 a cada 1.000 vezes, e o desenho é o mesmo das páginas resolvidas: só nas frases curtas.
-- **Contra:** nas páginas resolvidas, o autor ajustou o texto claro, e a cifra desmancha as somas. Não achamos cifra que explique o excesso sobreviver aqui. Além disso, já olhamos muitas medidas, e alguma sempre se destaca.
+- **Contra:** com a [pontuação corrigida](#sinais-que-faltam-na-transcrição) surgem três frases curtas novas, e nenhuma soma primo: 18 de 58. Nas páginas resolvidas, o autor ajustou o texto claro, e a cifra desmancha as somas. Não achamos cifra que explique o excesso sobreviver aqui. Além disso, já olhamos muitas medidas, e alguma sempre se destaca.
 - **Conclusão:** é a marca mais estranha depois das repetidas, mas não sabemos se é real nem o que significaria.
 
 ### As somas do próprio livro como chave
