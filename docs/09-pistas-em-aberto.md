@@ -44,6 +44,7 @@ A posição é um número de Fibonacci (0, 1, 2, 3, 5, 8, 13…) mais 1. Nos doi
 O [CD de 2013](08-iso-2013.md) guarda dois arquivos em `tmp/`: `wisdom` (sabedoria) e `folly` (tolice).
 
 - **Visto:** têm 3368 bytes, são **idênticos** e parecem dados aleatórios (entropia 7,94 de 8). SHA-256 começa com `7e5ec097728197f5`.
+- **Pista:** foram salvos [logo depois do `560.17`](08-iso-2013.md#o-que-as-datas-contam), com cerca de um minuto e meio entre um e outro. O `560.17` é um arquivo de ruído usado como chave, então `wisdom` pode ser do mesmo tipo.
 - **Não se sabe:** o que são. Podem estar cifrados, ser uma chave ou só enchimento.
 
 ## Os primos que faltam
