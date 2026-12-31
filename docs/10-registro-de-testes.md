@@ -165,6 +165,18 @@ Outra pessoa já tinha [notado](https://github.com/dbourdeau/cyphersolver/issues
 - **Contra:** nas páginas resolvidas, o autor ajustou o texto claro, e a cifra desmancha as somas. Não achamos cifra que explique o excesso sobreviver aqui. Além disso, já olhamos muitas medidas, e alguma sempre se destaca.
 - **Conclusão:** é a marca mais estranha depois das repetidas, mas não sabemos se é real nem o que significaria.
 
+### As somas do próprio livro como chave
+Uma mensagem assinada de 2016 diz que os números do *Liber Primus* são a direção. Testamos se as somas dizem quanto andar no alfabeto.
+
+| Ideia | Tamanho | Textos plantados | Páginas |
+|---|---|---|---|
+| A soma das runas cifradas de uma palavra, linha, frase ou página decifra a próxima; ou as somas em fila, uma por runa | 6.054 combinações, com qualquer alfabeto e idioma | a certa marca de 50 a 246 | a melhor marcou 4,6 |
+| Somas das páginas resolvidas em fila, uma por runa | 239 mil combinações, com qualquer alfabeto e idioma | mesmo método da linha de cima | 5,4; sem a 1ª runa de cada linha, que a diagramação altera, 4,5 |
+| A soma do texto **já decifrado** da parte anterior decifra a próxima, em cadeia | 658 mil decifrações, em inglês | 16 de 16 abriram | igual ao sorteio |
+| Somas em fila, das páginas resolvidas e não resolvidas, aceitando pulos e runas falsas | 192 filas, 6,9 bilhões com os controles | 16 de 20 abriram | nada passou do filtro |
+
+**Limite:** só somas simples (primos ou posição no alfabeto) e algumas contas em cima delas. As três primeiras linhas não aceitam runas falsas.
+
 ## A página da deep web
 A página 73 dá só o hash de 512 bits de uma página, sem endereço. Um hash confirma um arquivo que se tem em mãos, mas não diz onde ele está.
 
