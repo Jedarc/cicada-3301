@@ -74,13 +74,21 @@ Cifrar um texto qualquer daria umas 446 repetidas; o livro tem 86. Simulamos vá
 | Pular até parar de repetir | 0 | não |
 | Pular só em 4 de cada 5 vezes, ao acaso | 97 | **sim** |
 | Nunca repetir, e depois espalhar 10% de runas falsas | 87 | **sim** |
+| Nunca repetir, com 6 ou 7 sinais a mais que não são escritos | 80 a 89 | **sim** |
 | Nunca repetir, e depois embaralhar blocos de 5 runas | 88 | não: as repetidas cairiam em posições regulares |
 | Baralho sem chave: a runa usada muda de lugar | varia | quase nunca: 2 de 300 baralhos imitaram as páginas |
 
 No baralho simulado, toda repetida viria da mesma letra do texto. As posições das 86 dentro das palavras não combinam com nenhuma letra que testamos.
 
-- **O que sobra:** as duas regras marcadas com sim deixam a mesma marca, e não dá para separá-las só pelas runas. A segunda já tinha sido proposta no registro do Pastebin citado no fim da página, porque também explicaria palavras compridas demais.
+- **O que sobra:** as três regras marcadas com sim deixam a mesma marca, e não dá para separá-las só pelas runas. A das runas falsas já tinha sido proposta no registro do Pastebin citado no fim da página, porque também explicaria palavras compridas demais.
 - **Por que importa:** com runas falsas no meio, uma chave certa sairia do passo a cada dez runas. Por isso refizemos a busca [aceitando runas falsas](#e-se-houver-runas-falsas).
+
+### Sinais que não são escritos
+A ideia vem de [outro projeto](https://github.com/y22t19053/cicada3301). A cifra teria uns 36 sinais, dos quais só 29 são runas. Os outros não aparecem no papel, mas contam como "o anterior". Se saem ᚠ, um sinal mudo e ᚠ, a gente vê duas ᚠ seguidas. É a única das três que chega perto de 86 sem ajustar uma porcentagem.
+
+Nela, os saltos da chave não são ao acaso: dá para prever todos. Testamos de 30 a 41 sinais, com 33 sequências e 332 palavras como chave, em cada página, e as sequências também em cada seção. São 19 milhões de tentativas. **Nenhuma abriu**, e 38 de 40 textos plantados abriram.
+
+**Limite:** só vale para essas chaves e para texto em inglês.
 
 ## O eco de cinco em cinco
 Dentro de uma mesma palavra, runas a cinco posições de distância são iguais mais vezes do que deviam. A observação é de outros projetos; refizemos a conta do zero.
@@ -130,7 +138,18 @@ Trocando cada runa pelo seu número primo e somando, as frases já decifradas d�
 | Parábola (trecho 17) | 4 | **4** | 1 |
 | Os dois koans (trechos 3 e 5) | 16 | 5 | 4 |
 
-O autor montou as próprias frases para somarem primos; os koans fogem à regra. Nas páginas ainda cifradas, 31 das 168 frases somam primos, contra uns 22 por acaso: um pouco acima, mas fraco demais para ser pista (palavras, linhas e páginas dão o normal).
+O autor montou as próprias frases para somarem primos; os koans fogem à regra. 
+
+**Nas páginas ainda cifradas** também há um excesso, sem decifrar nada:
+
+| Frases cifradas | Primas | Por acaso |
+|---|---|---|
+| Todas (168) | 31 | 21 |
+| Até 7 palavras (55) | **18** | 8 |
+
+O corte em 7 palavras é o que mais favorece a ideia. Descontando essa escolha, um sorteio faria igual em cerca de 1 a cada 700 vezes. Outra pessoa já tinha [notado o excesso](https://github.com/dbourdeau/cyphersolver/issues/3028). Palavras, linhas e páginas dão o normal. É um indício, não uma prova: já olhamos muitas medidas, e alguma sempre se destaca.
+
+Se for real, o autor ajustou o texto **depois** de cifrar. Runas falsas dariam essa liberdade, mas isso é palpite nosso.
 
 **Para que serve:** é um selo de qualidade. Uma decifração verdadeira deve trazer frases que somam primos, e uma inventada não.
 
@@ -141,12 +160,17 @@ A página 73 dá só o hash de 512 bits de uma página, sem endereço. Um hash c
 |---|---|---|
 | Hash de tudo o que está guardado | 2.473 arquivos dos acervos e do repositório, com variações de quebra de linha e linha por linha | nenhum igual |
 | Hash dos endereços `.onion` conhecidos | 23 endereços, em várias formas de escrever | nenhum igual |
+| Endereço escondido no próprio hash | [teoria publicada](https://monokro.me/cicada-3301-has-the-illumination-been-concealed): os 8 primeiros sinais de cada linha formariam um `.onion` | sem apoio: a diferença que motivou a ideia aparece em 74% dos hashes sorteados, e não há cópia desse endereço nos dois sites-ponte que consultamos |
 | Cópias de endereços do 3301 na Wayback Machine | 13 endereços consultados, 6 páginas baixadas | nenhum igual |
 
 - **Algoritmos:** 18 de 512 bits. SHA-512, SHA3, Keccak, BLAKE2b, BLAKE-512, Streebog, Skein, Grøstl, JH, MD6, CubeHash, LSH, três versões do Whirlpool e três do FNV. Os que faltavam vieram do [dwh-hashkit](https://github.com/tweqx/dwh-hashkit), que lemos antes e rodamos em container sem internet. Dois arquivos com mais de 120 MB só passaram pelos seis primeiros que testamos.
 - **As seis páginas da Wayback:** quatro são só um aviso do site-ponte `onion.to`. As outras duas são originais, de 7 de janeiro de 2014: a página "Patience is a virtue" com 340 e depois 402 caracteres, enquanto o texto ainda crescia. O conteúdo confere com a [cópia que temos](../artefatos/2014/stage03/cu343l33nqaekrnw.onion/index.html).
 - **Outros acervos da época:** o maior que achamos, o [arquivo do Gwern](https://gwern.net/dnm-archive), é quase todo de mercados ilegais, e não baixamos. Não achamos públicos os dados das pesquisas acadêmicas de 2013.
+- **O que falta olhar:** o índice da Wayback lista 10.546 arquivos de 658 endereços da rede Tor, guardados pelo `onion.to` entre 2013 e 2015. Uns 6.800 são texto. Só consultamos o índice: o conteúdo é desconhecido e pode ser ilegal.
 - **Não acessamos nenhum endereço `.onion`.** Os curtos daquela época deixaram de funcionar na rede Tor em 2021. Resta alguém ter guardado uma cópia exata, byte a byte.
+
+## E se o resultado não for texto?
+Olhamos as páginas cruas e depois de aplicar primos, contador e cinco palavras-chave. Convertemos as runas em bytes de oito jeitos e procuramos começo de arquivo (imagem, zip, PDF, áudio), texto comum, endereço `.onion` e sinais de compressão. **Nada:** o maior pedaço legível tem 15 letras e sinais, e em sorteios iguais dá 16.
 
 ## Buscas de chave
 | Busca | Alcance | Resultado |
@@ -210,6 +234,7 @@ Boa parte das medidas acima já tinha sido publicada. Vale ler antes de começar
 - O eco de cinco em cinco e as frases que somam primos aparecem no mesmo registro, que credita o eco também a `murphyaidanbusiness-ux/liberprimus`.
 - [Medidas do Liber Primus](https://artwaste.land/strata/liber-primus-measured/), com a contagem de repetidas.
 - [Primeira runa da linha](https://github.com/FlareZ123/liber-primus/issues/2279) e a regra de [pular a chave na repetida](https://github.com/dbourdeau/cyphersolver/issues/3028).
+- [Arquivo de pesquisa do LP2](https://github.com/y22t19053/cicada3301), com centenas de ataques registrados. Conclui, como nós, que a causa das repetidas não dá para identificar só pelas runas.
 - [LiberPrayground](https://relikd.github.io/LiberPrayground/results), com análises por página.
 
 ## Para onde ir agora (opinião)
