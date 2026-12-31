@@ -242,10 +242,24 @@ IN ALMOST ALL LATITUDES MEN DIG INTO TH_E EAR_TH FOR AN ECU_AC_LE TEMPERATURE
 - **O que isso vale:** se todas as páginas ou seções usassem um desses métodos, seria muito improvável não abrir nenhuma. Se só uma usasse, poderia ter escapado.
 - **Não cobre:** proporção de runas falsas bem maior que 10%, camadas que não recomeçam na página nem na seção, ou livros fora da lista.
 
+## E se a chave estiver nos arquivos do 3301?
+Tentamos como chave os bytes de tudo o que o grupo publicou: o CD de 2013, as músicas, as imagens, os sites e o `wisdom`. São 260 MB, **em todas as posições**, e a busca aceita pulos e runas falsas.
+
+| Chave | Alcance | Acha das plantadas | Páginas reais |
+|---|---|---|---|
+| Bytes dos arquivos, lidos de 9 jeitos, de frente e de trás para frente | 2,8 trilhões de tentativas | 41 de 54 com pulos, 18 de 53 com falsas | a melhor deu +0,06; um sorteio deu +0,30 |
+| Letras, dígitos, números e assinaturas PGP das mensagens | 568 chaves, 78 bilhões | 16 de 20 | nada legível |
+
+As 9 leituras: resto da divisão por 29 (com e sem descarte), metades do byte, só os bytes abaixo de 29, pedaços de 5 bits, de 16 bits e escala.
+
+**Limite:** alfabeto na ordem normal e texto em inglês. O CD foi lido como imagem; os arquivos compactados dentro dele não foram abertos.
+
 ## Arquivos, imagens e áudio
 | Teste | Alcance | Resultado |
 |---|---|---|
 | `wisdom` combinado (XOR) com outros arquivos | 213 artefatos | nada reconhecível |
+| `wisdom` combinado com cada posição dos mesmos 260 MB | XOR, soma e subtração, nos dois sentidos | maior texto seguido: 19 sinais, acaso; o texto plantado apareceu |
+| `wisdom` como arquivo cifrado com senha | 21 mil senhas, 7 cifras da época (3DES, Blowfish, CAST5, RC4, AES, DES), 1,6 milhão de tentativas | nada reconhecível |
 | OutGuess com 16 senhas prováveis | 11 imagens | só ruído |
 | MP3Stego 1.1.19 com 28 senhas | 4 gravações | só alarmes falsos, na taxa de senhas inventadas |
 | Estrutura dos MP3, frequências extremas, diferença entre canais | 4 gravações | nenhuma mensagem |

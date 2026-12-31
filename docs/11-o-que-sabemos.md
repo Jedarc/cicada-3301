@@ -24,6 +24,7 @@ Nas páginas fechadas, pelo menos **sozinhas**, estas ideias não servem:
 | Um livro como chave | texto tem letras preferidas, e elas vazariam |
 | Primos, Fibonacci, π e outras sequências famosas | testamos 33, com qualquer alfabeto e idioma |
 | As somas do próprio livro | testamos as formas mais simples |
+| Os arquivos do próprio 3301 como chave | testamos os bytes de 260 MB, em todas as posições |
 
 **O ponto fraco:** se a chave pula valores ou há runas falsas no meio, algumas dessas provas perdem força. Refizemos parte das buscas aceitando isso, e também não abriu.
 
