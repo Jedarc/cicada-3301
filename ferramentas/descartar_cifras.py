@@ -3,7 +3,8 @@
 
 Uso: python3 ferramentas/descartar_cifras.py [livro.txt]
 
-O livro (em inglês, texto puro) entra como chave; sem ele, usa Self-Reliance, de 2014.
+O livro (em inglês, texto puro, dentro da pasta atual) entra como chave;
+sem ele, usa Self-Reliance, de 2014.
 
 desnível:  runas usadas de forma desigual; entre -3 e 3 é o que um sorteio dá.
 repetidas: runa igual à anterior; num sorteio, 3,4%.
@@ -12,13 +13,15 @@ período:   sinal da melhor chave repetida de 2 a 200 runas; até 4,5 é acaso.
 salt:      coincidência entre linhas que começam com a mesma runa; 3,4% é acaso, 6% é chave igual.
 """
 import collections
+import hashlib
+import itertools
 import math
 import pathlib
-import random
 import re
-import sys
+from collections.abc import Iterator
 
 import runas
+from linha_de_comando import read_arguments, read_text
 
 ARTIFACTS = pathlib.Path(__file__).resolve().parent.parent / "artefatos"
 MESSAGE_BOOK = ARTIFACTS / "2013/livro-do-codigo.txt"
@@ -35,9 +38,20 @@ def unsolved_lines() -> list[list[int]]:
     return [line for line in lines if line]
 
 
-def book_values(path: pathlib.Path) -> list[int]:
-    words = re.findall("[A-Z]+", path.read_text(encoding="utf-8", errors="replace").upper())
+def artifact_text(path: pathlib.Path) -> str:
+    return path.read_text(encoding="utf-8", errors="replace")
+
+
+def text_values(text: str) -> list[int]:
+    words = re.findall("[A-Z]+", text.upper())
     return [value for word in words for value in runas.key_values(word)]
+
+
+def scattered_runes() -> Iterator[int]:
+    """Runas com cara de sorteio, mas iguais a cada execução."""
+    for counter in itertools.count():
+        digest = hashlib.sha256(str(counter).encode()).digest()
+        yield int.from_bytes(digest, "big") % SIZE
 
 
 def add_key(message: list[int], key: list[int]) -> list[int]:
@@ -50,12 +64,12 @@ def cipher_in_pairs(message: list[int]) -> list[int]:
     return [value for first, second in pairs for value in ((3 * first + 7 * second) % SIZE, (5 * first + 2 * second) % SIZE)]
 
 
-def add_salted_key(message: list[int], line_sizes: list[int], generator: random.Random) -> list[int]:
+def add_salted_key(message: list[int], line_sizes: list[int], scattered: Iterator[int]) -> list[int]:
     """A primeira runa de cada linha é o salt, que escolhe a chave da linha."""
-    keys = [[generator.randrange(SIZE) for _ in range(max(line_sizes))] for _ in range(SIZE)]
+    keys = [list(itertools.islice(scattered, max(line_sizes))) for _ in range(SIZE)]
     output: list[int] = []
     for size in line_sizes:
-        salt = generator.randrange(SIZE)
+        salt = next(scattered)
         output += [salt, *add_key(message[len(output) + 1:len(output) + size], keys[salt])]
     return output
 
@@ -105,20 +119,21 @@ def same_salt_rate(values: list[int], line_sizes: list[int]) -> float:
 
 
 def main() -> None:
+    arguments = read_arguments(__doc__, 0, 1)
+    key_text = read_text(arguments[0]) if arguments else artifact_text(KEY_BOOK)
     lines = unsolved_lines()
     line_sizes = [len(line) for line in lines]
     unsolved = [value for line in lines for value in line]
-    key_book = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else KEY_BOOK
-    message = book_values(MESSAGE_BOOK)[:len(unsolved)]
-    generator = random.Random(3301)  # NOSONAR: sorteio repetível para comparação, não é segurança
+    message = text_values(artifact_text(MESSAGE_BOOK))[:len(unsolved)]
+    scattered = scattered_runes()
     samples = {
         "PÁGINAS SEM SOLUÇÃO": unsolved,
-        "runas sorteadas": [generator.randrange(SIZE) for _ in unsolved],
+        "runas sorteadas": list(itertools.islice(scattered, len(unsolved))),
         "palavra-chave": add_key(message, runas.key_values("DIVINITY")),
-        "livro como chave": add_key(message, book_values(key_book)),
+        "livro como chave": add_key(message, text_values(key_text)),
         "o próprio texto como chave": add_key(message, runas.key_values("DIVINITY") + message),
         "runas cifradas em pares": cipher_in_pairs(message),
-        "salt no começo da linha": add_salted_key(message, line_sizes, generator),
+        "salt no começo da linha": add_salted_key(message, line_sizes, scattered),
     }
     print(f"{'':27} desnível  repetidas  pares  período   salt")
     for name, values in samples.items():

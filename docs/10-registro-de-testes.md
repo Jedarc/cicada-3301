@@ -48,7 +48,7 @@ Para ver as marcas, ou testar um livro seu como chave:
 
 ```bash
 python3 ferramentas/descartar_cifras.py
-python3 ferramentas/descartar_cifras.py meu-livro.txt
+python3 ferramentas/descartar_cifras.py meu-livro.txt   # em inglês, dentro da pasta do repositório
 ```
 
 ## E se houver um salt?
