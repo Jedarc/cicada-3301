@@ -88,6 +88,7 @@ A página 73 diz que existe na deep web uma página cujo hash é:
 São 512 bits. O algoritmo não é informado, e a página nunca foi encontrada.
 
 ## Por onde atacar (opinião)
+- Comece pelo resumo: [o que sabemos hoje](11-o-que-sabemos.md).
 - Procure a regra que evita runas repetidas. Um livro ou o próprio texto como chave, sozinhos, já estão descartados.
 - Hipóteses baratas de automatizar: fluxos derivados de primos e totiente com deslocamentos e reinícios por seção; crib dragging com o vocabulário das páginas resolvidas.
 - A comunidade já tentou muita coisa em força bruta. Veja o [registro de testes](10-registro-de-testes.md) antes de começar.

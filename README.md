@@ -4,6 +4,8 @@ Em 2012, uma imagem anônima na internet convidou "pessoas altamente inteligente
 
 **Primeira vez aqui? Leia [Comece aqui](docs/00-introducao.md).**
 
+**Quer saber em que pé está o mistério?** Leia [O que sabemos hoje](docs/11-o-que-sabemos.md) (conta soluções).
+
 ![a primeira imagem, de 2012](artefatos/2012/1CcV1.jpg)
 
 ## Para jogar
@@ -47,6 +49,7 @@ Veja a [trilha dos desafios](desafios/README.md), com o que cada passo ensina e 
 8. [O CD de 2013: auditoria e boot seguro](docs/08-iso-2013.md)
 9. [Pistas em aberto](docs/09-pistas-em-aberto.md)
 10. [Registro de testes: o que já tentamos](docs/10-registro-de-testes.md)
+11. [O que sabemos hoje: resumo da investigação](docs/11-o-que-sabemos.md)
 
 Walkthroughs completos: [2012](docs/walkthroughs/2012.md), [2013](docs/walkthroughs/2013.md), [2014](docs/walkthroughs/2014.md), [2016](docs/walkthroughs/2016.md).
 

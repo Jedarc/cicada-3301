@@ -2,7 +2,9 @@
 
 # Registro de testes
 
-Tudo o que já tentamos nas páginas sem solução do Liber Primus, para ninguém repetir sem querer. **Nenhuma página foi aberta.** Estado em 30 de dezembro de 2026.
+**Quer só o resumo?** Leia [O que sabemos hoje](11-o-que-sabemos.md).
+
+Tudo o que já tentamos nas páginas sem solução do Liber Primus, para ninguém repetir sem querer. **Nenhuma página foi aberta.** Estado em 31 de dezembro de 2026.
 
 São 55 páginas com runas: 12.956 runas, os trechos 7 a 15 da [transcrição](../artefatos/liber-primus/transcricao-runas.txt).
 
@@ -148,7 +150,7 @@ O autor montou as próprias frases para somarem primos; os koans fogem à regra.
 | Páginas resolvidas, runas ainda cifradas | 3 de 26 (acaso: cerca de 4) | no acaso |
 | Páginas não resolvidas, runas cifradas | **18 de 55** (acaso: 8) | no acaso |
 
-**Para que serve:** é um selo de qualidade. Uma decifração verdadeira deve trazer frases curtas que somam primos, e uma inventada não.
+**Para que serve:** é um selo de qualidade. Uma decifração verdadeira deve trazer frases curtas que somam primos, e uma inventada não. Para conferir uma: `python3 ferramentas/somar_frases.py solucao.txt`.
 
 ### O excesso nas páginas não resolvidas
 Outra pessoa já tinha [notado](https://github.com/dbourdeau/cyphersolver/issues/3028). Fomos atrás da causa:

@@ -34,16 +34,17 @@ python3 ferramentas/runas.py --trecho 7 --primos        # o método da página 7
 python3 ferramentas/runas.py --trecho 7 --palpite "A WARNING"
 ```
 
-Ideias ainda baratas de automatizar:
+Antes de investir numa ideia, veja [o que já está descartado](../../../docs/11-o-que-sabemos.md#o-que-já-está-descartado): primos, livros e o próprio texto como chave já foram testados. O que continua em aberto:
 
-- fluxos derivados dos primos e do totiente, com outro ponto de partida ou reiniciando a cada página;
-- *autokey*: a chave é o próprio texto já decifrado;
-- *crib* com o vocabulário das páginas resolvidas (`THE PRIMES`, `AN INSTRUCTIAN`, `SOME WISDOM`), em várias posições.
+- descobrir a regra que evita runas repetidas;
+- *crib*: supor que uma palavra das páginas resolvidas (`THE PRIMES`, `AN INSTRUCTIAN`, `SOME WISDOM`) está em certa posição e ver que chave ela exigiria.
 
 As funções de [`runas.py`](../../../ferramentas/runas.py) podem ser importadas em um script seu.
 
 ## Antes de comemorar
 Uma chave tirada do próprio trecho sempre "decifra" o começo dele. Uma solução só vale se o inglês **continuar fazendo sentido muito além** do que você usou para montá-la.
+
+Depois, passe pela [conferência em três passos](../../../docs/11-o-que-sabemos.md#achou-uma-solução-confira).
 
 A comunidade já tentou bastante força bruta. Anote cada hipótese, o trecho e o resultado.
 
