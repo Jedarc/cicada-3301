@@ -79,7 +79,7 @@ Cifrar um texto qualquer daria umas 446 repetidas; o livro tem 86. Simulamos vá
 No baralho simulado, toda repetida viria da mesma letra do texto. As posições das 86 dentro das palavras não combinam com nenhuma letra que testamos.
 
 - **O que sobra:** as duas regras marcadas com sim deixam a mesma marca, e não dá para separá-las só pelas runas. A segunda já tinha sido proposta no registro do Pastebin citado no fim da página, porque também explicaria palavras compridas demais.
-- **Por que importa:** com runas falsas no meio, uma chave certa sairia do passo a cada dez runas. Nossas buscas acima não preveem isso.
+- **Por que importa:** com runas falsas no meio, uma chave certa sairia do passo a cada dez runas. Por isso refizemos a busca [aceitando runas falsas](#e-se-houver-runas-falsas).
 
 ## A página da deep web
 A página 73 dá só o hash de 512 bits de uma página, sem endereço. Um hash confirma um arquivo que se tem em mãos, mas não diz onde ele está.
@@ -117,6 +117,25 @@ Todas em inglês (o *Poema Rúnico* também em inglês antigo). Outra edição o
 
 </details>
 
+## E se houver runas falsas?
+Nesta busca, cada runa podia ser verdadeira, falsa ou ter pulado um valor da chave. As mensagens plantadas tinham 10% de runas falsas, e a busca as separa sozinha (`_` marca a runa descartada):
+
+```
+IN ALMOST ALL LATITUDES MEN DIG INTO TH_E EAR_TH FOR AN ECU_AC_LE TEMPERATURE
+```
+
+| Busca | Acha das mensagens plantadas | Páginas reais |
+|---|---|---|
+| Palavras e sequências numéricas, com e sem segunda camada, chave recomeçando a cada página | 9 de 20 | nada |
+| 63 obras + segunda camada, recomeçando a cada página | 36 de 100 | nada |
+| Iniciais de linha sem segunda camada, a partir de qualquer ponto | 18 de 20 | nada |
+| As mesmas chaves + segunda camada, recomeçando a cada seção | 73 de 100 | nada |
+
+- **Alcance:** 4,4 trilhões de tentativas, com as mesmas obras, partes de livros e camadas das buscas acima.
+- **Nota:** uma mensagem plantada aberta fica perto de +0,9. A melhor página real deu -0,16, igual ao melhor sorteio.
+- **O que isso vale:** se todas as páginas ou seções usassem um desses métodos, seria muito improvável não abrir nenhuma. Se só uma usasse, poderia ter escapado.
+- **Não cobre:** proporção de runas falsas bem maior que 10%, camadas que não recomeçam na página nem na seção, ou livros fora da lista.
+
 ## Arquivos, imagens e áudio
 | Teste | Alcance | Resultado |
 |---|---|---|
@@ -137,7 +156,7 @@ Boa parte das medidas acima já tinha sido publicada. Vale ler antes de começar
 - [LiberPrayground](https://relikd.github.io/LiberPrayground/results), com análises por página.
 
 ## Para onde ir agora (opinião)
-Chutar mais livros rende pouco. Vale mais refazer as buscas aceitando **runas falsas** no meio do texto, ou encontrar uma cópia antiga da página que a [página 73](05-liber-primus.md#a-pendência-mais-concreta) cita.
+Chutar mais livros rende pouco. Mesmo aceitando runas falsas, nada abriu. Vale mais entender **a regra que evita repetidas**, ou encontrar uma cópia antiga da página que a [página 73](05-liber-primus.md#a-pendência-mais-concreta) cita.
 
 ---
 [← Pistas em aberto](09-pistas-em-aberto.md)
