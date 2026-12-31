@@ -16,6 +16,7 @@ Três páginas do Liber Primus trazem o mesmo conjunto de cinco pontos, em posi�
 ![os cinco pontos das páginas 24, 40 e 73, o quarto espelhamento e os quatro sobrepostos](imagens/cinco-pontos.png)
 
 - **Visto:** a [página 40](../artefatos/liber-primus/paginas/40.jpg) é a [24](../artefatos/liber-primus/paginas/24.jpg) de cabeça para baixo; a [73](../artefatos/liber-primus/paginas/73.jpg) é a 24 virada de lado. A diferença é de 1 ou 2 pixels.
+- As cores são nossas, para comparar as posições. No livro os pontos são pretos.
 - **Visto:** a quarta combinação (os dois espelhos juntos) não foi encontrada em nenhuma página.
 - **Não se sabe:** o significado. A comunidade já [registrou os símbolos espelhados](https://uncovering-cicada.fandom.com/wiki/Symbols/Drawing/Art_of_Liber_Primus).
 
@@ -61,19 +62,8 @@ No servidor de 2013, o comando `primes` [pulava todos os primos entre 71 e 1229]
 
 Uma árvore tênue, parecida com a das páginas 49 e 72, aparece ao clarear [esta imagem de 2016](../artefatos/2016/4gq25.jpg). As cópias repetidas do corpo, das trepadeiras e das molduras são carimbos iguais: não achamos diferenças escondidas entre elas.
 
-## O que já testamos sem resultado
-Registrado para ninguém repetir sem mudar a abordagem.
-
-| Teste | Alcance | Resultado |
-|---|---|---|
-| Sequência da tabela como chave | 54 páginas sem solução, começo de cada uma | igual a chave sorteada |
-| `wisdom` como chave das runas | idem | igual a chave sorteada |
-| `wisdom` combinado (XOR) com outros arquivos | 213 artefatos | nada reconhecível |
-| OutGuess com 16 senhas prováveis | 11 imagens | só ruído |
-| MP3Stego 1.1.19 com 28 senhas | 4 gravações | só alarmes falsos, na taxa de senhas inventadas |
-| Estrutura dos MP3, frequências extremas, diferença entre canais | 4 gravações | nenhuma mensagem |
-
-As quatro gravações foram codificadas com LAME, e o MP3Stego só esconde dados em MP3 que ele mesmo codifica. Os testes de chave foram simples: descartam o uso direto, não variações.
+## O que já testamos
+Está tudo no [registro de testes](10-registro-de-testes.md): cifras descartadas, chaves e livros tentados, áudio e imagens.
 
 ---
-[← O CD de 2013](08-iso-2013.md)
+[← O CD de 2013](08-iso-2013.md) · [Registro de testes →](10-registro-de-testes.md)

@@ -88,10 +88,10 @@ A página 73 diz que existe na deep web uma página cujo hash é:
 São 512 bits. O algoritmo não é informado, e a página nunca foi encontrada.
 
 ## Por onde atacar (opinião)
-- Procure cifras de fluxo longas ou *autokey* (a chave é o próprio texto); análise de frequência sozinha não vai render.
+- Procure a regra que evita runas repetidas. Um livro ou o próprio texto como chave, sozinhos, já estão descartados.
 - Hipóteses baratas de automatizar: fluxos derivados de primos e totiente com deslocamentos e reinícios por seção; crib dragging com o vocabulário das páginas resolvidas.
-- A comunidade já tentou muita coisa em força bruta. Registre o que testar, para não repetir.
-- Desenhos, a tabela da página 32 e o que já testamos: [pistas em aberto](09-pistas-em-aberto.md).
+- A comunidade já tentou muita coisa em força bruta. Veja o [registro de testes](10-registro-de-testes.md) antes de começar.
+- Desenhos e a tabela da página 32: [pistas em aberto](09-pistas-em-aberto.md).
 
 ---
 [← 2015–2017](04-2015-2017.md) · [Assinaturas PGP →](06-assinaturas-pgp.md)

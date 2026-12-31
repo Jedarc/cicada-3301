@@ -1,0 +1,113 @@
+[Início](../README.md) · [Desafios](../desafios/README.md)
+
+# Registro de testes
+
+Tudo o que já tentamos nas páginas sem solução do Liber Primus, para ninguém repetir sem querer. **Nenhuma página foi aberta.** Estado em 30 de dezembro de 2026.
+
+São 55 páginas com runas: 12.956 runas, os trechos 7 a 15 da [transcrição](../artefatos/liber-primus/transcricao-runas.txt).
+
+## Como ler
+Procurar uma chave é como testar chaves numa fechadura: se nenhuma abre, a culpa pode ser da chave ou da mão. Por isso cada busca teve dois controles:
+
+- **Mensagem plantada:** ciframos um texto nosso com o método testado. A busca precisa achá-lo.
+- **Runas sorteadas:** a busca roda também em puro sorteio. Se a página real só empata com o sorteio, o que saiu é ruído.
+
+## O que as páginas mostram
+| Medida | Páginas sem solução | Sorteio |
+|---|---|---|
+| Runas usadas de forma desigual | não | não |
+| Runa igual à anterior | **0,66%** (86 vezes) | 3,4% |
+| Blocos, períodos e trechos que se repetem | não | não |
+| Primeira runa de cada linha | **fora do padrão** | normal |
+
+- **As repetidas são a única marca da cifra.** Alguma regra evita repetir a runa anterior. A comunidade conhece isso há anos.
+- **A primeira runa da linha é diagramação.** As runas largas não cabem no fim da linha e descem para a seguinte. Uma simulação só com a largura das letras dá o mesmo efeito. Sinal de que o texto foi cifrado antes de ser distribuído nas linhas.
+- **O F não segue a regra antiga.** Nas páginas resolvidas com chave, os 14 F do texto ficaram sem cifrar. Com essa regra, aqui haveria entre 660 e 830 F; há 458, o normal de um sorteio.
+
+## Já avaliamos todos os tipos de cifra?
+Não, e ninguém consegue: sempre dá para inventar mais uma. Mas muitas famílias deixam uma marca que não depende da chave. Se a marca não está nas páginas, a família inteira sai de uma vez.
+
+| Família | Situação | Por quê |
+|---|---|---|
+| Troca simples de letras, Atbash, César | descartada | as letras comuns continuariam comuns |
+| Só embaralhar a ordem das letras | descartada | idem |
+| Palavra-chave repetida e tabelas (Vigenère, Beaufort, Trithemius, Alberti) | descartada até 3.000 runas de período fixo | o período apareceria |
+| As mesmas, pulando valores da chave | descartada só para chaves curtas | com pulos, o sinal some em chaves longas |
+| Rotores com alfabetos fixos | descartada até 3.000 posições | idem |
+| Blocos de 2 a 5 runas (Hill, tabelas de pares) | descartada | haveria muitos blocos repetidos |
+| Texto como chave: livro, iniciais ou a própria mensagem | descartada sozinha | texto tem letras preferidas, e elas vazariam |
+| Runa que depende de outra cifrada, até 80 antes | descartada com tabela fixa | haveria ligação entre as duas |
+| Duas camadas: livro + primos, contador, Fibonacci ou palavra | testada em parte | só com os livros e camadas da lista abaixo |
+| Salt | testada em parte | veja a seguir |
+| Números calculados do livro, como a soma de cada linha | em aberto | não deixam marca; só testamos os livros da lista |
+| Cifras modernas (RC4, AES, hash) e chave sorteada | em aberto | o resultado parece sorteio; sem a chave não há o que ver |
+
+Todas as famílias de "letra + chave" ainda precisariam de uma regra extra para explicar a falta de repetidas.
+
+Para ver as marcas, ou testar um livro seu como chave:
+
+```bash
+python3 ferramentas/descartar_cifras.py
+python3 ferramentas/descartar_cifras.py meu-livro.txt
+```
+
+## E se houver um salt?
+Salt é um pedaço aleatório misturado à senha, para a mesma senha dar resultados diferentes. Ele costuma ficar à vista, no começo da mensagem.
+
+| Hipótese | Como testamos | Resultado |
+|---|---|---|
+| A 1ª runa (ou a última) de cada linha, frase, palavra ou página escolhe a chave | trechos com o mesmo salt coincidiriam em 6% das posições | 3,4% a 3,5%: acaso |
+| Um pedaço da página somado, colado ou intercalado à chave | 52 salts por página, 881 chaves | igual ao sorteio |
+| Senha + salt passando por hash ou RC4 | 277 senhas, 21 salts por página, 7 algoritmos | igual ao sorteio |
+
+**Limite:** um salt longo, diferente em cada página, com uma senha que não está na lista, passaria despercebido.
+
+## Buscas de chave
+| Busca | Alcance | Resultado |
+|---|---|---|
+| Tabela da página 32, `wisdom` do CD de 2013 | começo de cada página | igual ao sorteio |
+| Palavras do livro, primos, totientes, Fibonacci e texto já aberto | 63 milhões de tentativas; aceita F em claro, pular a repetida e cifra dupla | igual ao sorteio |
+| "A letra EA vale zero" | posição das 86 repetidas | não bate com o EA |
+| Páginas ao contrário, primeira runa trocada com a última, trechos vermelhos como chave | 80 milhões | igual ao sorteio |
+| Espelhos dos cinco pontos (páginas 24, 40 e 73) | texto e primos nos dois sentidos | igual ao sorteio |
+| Dobrar o livro: cada página como chave de outra | todas com todas, nos dois sentidos | igual ao sorteio |
+| Livros como chave direta | 18 textos, 71 bilhões | igual ao sorteio |
+| Livros + segunda camada | 63 obras, 93 bilhões; acha 12 de cada 20 mensagens plantadas | igual ao sorteio |
+| Partes dos livros: iniciais e finais de linha, iniciais de palavra, frase e parágrafo, somas | 63 obras, com e sem segunda camada, 108 bilhões; acha 19 de cada 20 plantadas com iniciais de linha e 11 de cada 20 com soma e segunda camada | igual ao sorteio |
+
+<details><summary>As 63 obras</summary>
+
+- **Ligadas ao 3301:** *Mabinogion*, *Livro da Lei*, *Agrippa*, ensaios de Emerson, Blake (três livros), texto já aberto do Liber Primus.
+- **Kabalah e judaísmo:** *Sefer Yetzirah* (trad. Westcott), *The Kabbalah* (Ginsburg), *The Cabala* (Pick), *Hebraic Literature*, *Livro de Enoque*.
+- **Ocultismo e alquimia:** Crowley (*Liber Lapidis Lazuli*), Éliphas Lévi (*História da Magia*), Waite (tarô), Pike (*Moral e Dogma*), John Dee (prefácio e diário), Blavatsky (três), rosa-cruzes (dois), *A Crucificação Gnóstica*, *O Caibalion*, *O Espelho da Alquimia*, *Nova Luz da Alquimia*, *Simbolismo Oculto da Alquimia*.
+- **Filosofia e religião:** Platão (*República*, *Timeu*), Marco Aurélio, Epicteto, Plotino (vol. 1), Pitágoras (dois), Spinoza, Nietzsche (dois), Thoreau (dois), *Tao Te Ching*, *Dhammapada*, *Bhagavad Gita*, *Upanixades*, *Livro dos Mortos*, Bíblia King James.
+- **Mitologia e poesia:** *Edda* poética e em prosa, *Beowulf*, *Poema Rúnico*, *Ilíada*, *Odisseia*, *Metamorfoses* (I a VII), Bulfinch, *Gilgamesh*, *Kalevala*, *A Morte de Arthur* (vol. 1), *Paraíso Perdido*, *Divina Comédia*, *Alice*.
+
+Todas em inglês (o *Poema Rúnico* também em inglês antigo). Outra edição ou tradução pode dar chave diferente, e nas edições digitais a quebra de linha em prosa não é a do livro impresso.
+
+</details>
+
+## Arquivos, imagens e áudio
+| Teste | Alcance | Resultado |
+|---|---|---|
+| `wisdom` combinado (XOR) com outros arquivos | 213 artefatos | nada reconhecível |
+| OutGuess com 16 senhas prováveis | 11 imagens | só ruído |
+| MP3Stego 1.1.19 com 28 senhas | 4 gravações | só alarmes falsos, na taxa de senhas inventadas |
+| Estrutura dos MP3, frequências extremas, diferença entre canais | 4 gravações | nenhuma mensagem |
+| Cópias dos desenhos do Liber Primus | corpos, trepadeiras e molduras | carimbos iguais, sem diferença escondida |
+
+As quatro gravações foram codificadas com LAME, e o MP3Stego só esconde dados em MP3 que ele mesmo codifica.
+
+## Quem já andou por aqui
+Boa parte das medidas acima já tinha sido publicada. Vale ler antes de começar:
+
+- [Registro de ataques no Pastebin](https://pastebin.com/ndrbx8aF) (novembro de 2026, autoria declarada: uma IA): 24,6 bilhões de chaves e 4.015 livros, sem sucesso. Mostra que nenhuma chave independente da mensagem explica a falta de repetidas. Não refizemos as contas dele.
+- [Medidas do Liber Primus](https://artwaste.land/strata/liber-primus-measured/), com a contagem de repetidas.
+- [Primeira runa da linha](https://github.com/FlareZ123/liber-primus/issues/2279) e a regra de [pular a chave na repetida](https://github.com/dbourdeau/cyphersolver/issues/3028).
+- [LiberPrayground](https://relikd.github.io/LiberPrayground/results), com análises por página.
+
+## Para onde ir agora (opinião)
+Chutar mais livros rende pouco. Vale mais explicar **a regra que evita repetidas** ou achar a página da deep web que a [página 73](05-liber-primus.md#a-pendência-mais-concreta) cita.
+
+---
+[← Pistas em aberto](09-pistas-em-aberto.md)

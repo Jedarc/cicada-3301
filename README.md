@@ -46,6 +46,7 @@ Veja a [trilha dos desafios](desafios/README.md), com o que cada passo ensina e 
 7. [Fontes e contas](docs/07-fontes.md)
 8. [O CD de 2013: auditoria e boot seguro](docs/08-iso-2013.md)
 9. [Pistas em aberto](docs/09-pistas-em-aberto.md)
+10. [Registro de testes: o que já tentamos](docs/10-registro-de-testes.md)
 
 Walkthroughs completos: [2012](docs/walkthroughs/2012.md), [2013](docs/walkthroughs/2013.md), [2014](docs/walkthroughs/2014.md), [2016](docs/walkthroughs/2016.md).
 
