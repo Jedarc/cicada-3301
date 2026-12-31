@@ -81,6 +81,34 @@ No baralho simulado, toda repetida viria da mesma letra do texto. As posições 
 - **O que sobra:** as duas regras marcadas com sim deixam a mesma marca, e não dá para separá-las só pelas runas. A segunda já tinha sido proposta no registro do Pastebin citado no fim da página, porque também explicaria palavras compridas demais.
 - **Por que importa:** com runas falsas no meio, uma chave certa sairia do passo a cada dez runas. Por isso refizemos a busca [aceitando runas falsas](#e-se-houver-runas-falsas).
 
+## O eco de cinco em cinco
+Dentro de uma mesma palavra, runas a cinco posições de distância são iguais mais vezes do que deviam. A observação é de outros projetos; refizemos a conta do zero.
+
+| Medida | Valor |
+|---|---|
+| Iguais a 5 de distância, na mesma palavra | 104 em 2.105 (**4,9%**; o acaso dá 3,4%) |
+| Iguais a 5 de distância, em palavras diferentes | 3,4%: acaso |
+| Chance de um sorteio mostrar algo assim, contando todas as distâncias que olhamos | cerca de 1 em 90 |
+
+- **Se fosse real,** a cifra giraria em ciclos de cinco dentro da palavra.
+- **O que pesa contra:** com o alfabeto na ordem normal, as runas a cinco de distância que são *diferentes* também guardariam um rastro do inglês. Esse rastro não aparece.
+- **Conclusão:** ou é sorte, ou o alfabeto da cifra está embaralhado. Só com estas páginas não dá para decidir.
+
+## Frases que somam primos
+Trocando cada runa pelo seu número primo e somando, as frases já decifradas dão primos demais. Também já tinha sido notado por outros; conferimos.
+
+| Frases | Somas ímpares | Primas | Por acaso |
+|---|---|---|---|
+| Todas as páginas resolvidas | 62 | **44** | 18 |
+| Aviso (trecho 0) | 9 | **9** | 3 |
+| Uma instrução (trecho 6) | 5 | **5** | 2 |
+| Parábola (trecho 17) | 4 | **4** | 1 |
+| Os dois koans (trechos 3 e 5) | 16 | 5 | 4 |
+
+O autor montou as próprias frases para somarem primos; os koans fogem à regra. Nas páginas ainda cifradas, 31 das 168 frases somam primos, contra uns 22 por acaso: um pouco acima, mas fraco demais para ser pista (palavras, linhas e páginas dão o normal).
+
+**Para que serve:** é um selo de qualidade. Uma decifração verdadeira deve trazer frases que somam primos, e uma inventada não.
+
 ## A página da deep web
 A página 73 dá só o hash de 512 bits de uma página, sem endereço. Um hash confirma um arquivo que se tem em mãos, mas não diz onde ele está.
 
@@ -151,12 +179,13 @@ As quatro gravações foram codificadas com LAME, e o MP3Stego só esconde dados
 Boa parte das medidas acima já tinha sido publicada. Vale ler antes de começar:
 
 - [Registro de ataques no Pastebin](https://pastebin.com/ndrbx8aF) (novembro de 2026, autoria declarada: uma IA): 24,6 bilhões de chaves e 4.015 livros, sem sucesso. Mostra que nenhuma chave independente da mensagem explica a falta de repetidas. Não refizemos as contas dele.
+- O eco de cinco em cinco e as frases que somam primos aparecem no mesmo registro, que credita o eco também a `murphyaidanbusiness-ux/liberprimus`.
 - [Medidas do Liber Primus](https://artwaste.land/strata/liber-primus-measured/), com a contagem de repetidas.
 - [Primeira runa da linha](https://github.com/FlareZ123/liber-primus/issues/2279) e a regra de [pular a chave na repetida](https://github.com/dbourdeau/cyphersolver/issues/3028).
 - [LiberPrayground](https://relikd.github.io/LiberPrayground/results), com análises por página.
 
 ## Para onde ir agora (opinião)
-Chutar mais livros rende pouco. Mesmo aceitando runas falsas, nada abriu. Vale mais entender **a regra que evita repetidas**, ou encontrar uma cópia antiga da página que a [página 73](05-liber-primus.md#a-pendência-mais-concreta) cita.
+Chutar mais livros rende pouco. Mesmo aceitando runas falsas, nada abriu. Vale mais entender **a regra que evita repetidas** ou encontrar uma cópia antiga da página que a [página 73](05-liber-primus.md#a-pendência-mais-concreta) cita.
 
 ---
 [← Pistas em aberto](09-pistas-em-aberto.md)
