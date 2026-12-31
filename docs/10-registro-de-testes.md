@@ -140,18 +140,30 @@ Trocando cada runa pelo seu número primo e somando, as frases já decifradas d�
 
 O autor montou as próprias frases para somarem primos; os koans fogem à regra. 
 
-**Nas páginas ainda cifradas** também há um excesso, sem decifrar nada:
+**O ajuste está nas frases curtas.** Contando todas as frases, com soma par ou ímpar:
 
-| Frases cifradas | Primas | Por acaso |
+| Frases | Até 7 palavras | 8 a 15 palavras |
 |---|---|---|
-| Todas (168) | 31 | 21 |
-| Até 7 palavras (55) | **18** | 8 |
+| Páginas resolvidas, texto claro | **37 de 54** (acaso: 9) | 5 de 29 (acaso: 4) |
+| Páginas resolvidas, runas ainda cifradas | 3 de 26 (acaso: cerca de 4) | no acaso |
+| Páginas não resolvidas, runas cifradas | **18 de 55** (acaso: 8) | no acaso |
 
-O corte em 7 palavras é o que mais favorece a ideia. Descontando essa escolha, um sorteio faria igual em cerca de 1 a cada 700 vezes. Outra pessoa já tinha [notado o excesso](https://github.com/dbourdeau/cyphersolver/issues/3028). Palavras, linhas e páginas dão o normal. É um indício, não uma prova: já olhamos muitas medidas, e alguma sempre se destaca.
+**Para que serve:** é um selo de qualidade. Uma decifração verdadeira deve trazer frases curtas que somam primos, e uma inventada não.
 
-Se for real, o autor ajustou o texto **depois** de cifrar. Runas falsas dariam essa liberdade, mas isso é palpite nosso.
+### O excesso nas páginas não resolvidas
+Outra pessoa já tinha [notado](https://github.com/dbourdeau/cyphersolver/issues/3028). Fomos atrás da causa:
 
-**Para que serve:** é um selo de qualidade. Uma decifração verdadeira deve trazer frases que somam primos, e uma inventada não.
+| Pergunta | Resposta |
+|---|---|
+| Outra tabela de primos daria o mesmo? | quase nunca: 0,2% das tabelas embaralhadas |
+| Está concentrado em uma parte do livro? | não: 8 de 27 na primeira metade, 10 de 28 na segunda |
+| Essas frases são só letras trocadas de lugar? | não: as runas nelas são tão variadas quanto num sorteio |
+| Tirar uma runa das outras frases leva a primos, como se houvesse runas falsas? | não mais que o normal: 73%, contra 63% ± 7% |
+| As runas repetidas caem mais nelas? | não dá para dizer: são só 2 |
+
+- **A favor:** o acaso daria 18 ou mais em menos de 1 a cada 1.000 vezes, e o desenho é o mesmo das páginas resolvidas: só nas frases curtas.
+- **Contra:** nas páginas resolvidas, o autor ajustou o texto claro, e a cifra desmancha as somas. Não achamos cifra que explique o excesso sobreviver aqui. Além disso, já olhamos muitas medidas, e alguma sempre se destaca.
+- **Conclusão:** é a marca mais estranha depois das repetidas, mas não sabemos se é real nem o que significaria.
 
 ## A página da deep web
 A página 73 dá só o hash de 512 bits de uma página, sem endereço. Um hash confirma um arquivo que se tem em mãos, mas não diz onde ele está.
