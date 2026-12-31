@@ -115,10 +115,13 @@ A página 73 dá só o hash de 512 bits de uma página, sem endereço. Um hash c
 | Teste | Alcance | Resultado |
 |---|---|---|
 | Hash de tudo o que está guardado | 2.473 arquivos dos acervos e do repositório, com variações de quebra de linha e linha por linha | nenhum igual |
-| Hash dos endereços `.onion` conhecidos | 23 endereços, 828 formas de escrever | nenhum igual |
+| Hash dos endereços `.onion` conhecidos | 23 endereços, em várias formas de escrever | nenhum igual |
+| Cópias de endereços do 3301 na Wayback Machine | 13 endereços consultados, 6 páginas baixadas | nenhum igual |
 
-- **Algoritmos:** SHA-512, SHA3-512, Keccak-512, BLAKE2b, Whirlpool e Streebog. Faltam outros de 512 bits, como Skein e BLAKE-512.
-- **Não acessamos nenhum endereço.** Os `.onion` curtos daquela época deixaram de funcionar na rede Tor em 2021. Resta alguém ter guardado uma cópia exata, byte a byte.
+- **Algoritmos:** 18 de 512 bits. SHA-512, SHA3, Keccak, BLAKE2b, BLAKE-512, Streebog, Skein, Grøstl, JH, MD6, CubeHash, LSH, três versões do Whirlpool e três do FNV. Os que faltavam vieram do [dwh-hashkit](https://github.com/tweqx/dwh-hashkit), que lemos antes e rodamos em container sem internet. Dois arquivos com mais de 120 MB só passaram pelos seis primeiros que testamos.
+- **As seis páginas da Wayback:** quatro são só um aviso do site-ponte `onion.to`. As outras duas são originais, de 7 de janeiro de 2014: a página "Patience is a virtue" com 340 e depois 402 caracteres, enquanto o texto ainda crescia. O conteúdo confere com a [cópia que temos](../artefatos/2014/stage03/cu343l33nqaekrnw.onion/index.html).
+- **Outros acervos da época:** o maior que achamos, o [arquivo do Gwern](https://gwern.net/dnm-archive), é quase todo de mercados ilegais, e não baixamos. Não achamos públicos os dados das pesquisas acadêmicas de 2013.
+- **Não acessamos nenhum endereço `.onion`.** Os curtos daquela época deixaram de funcionar na rede Tor em 2021. Resta alguém ter guardado uma cópia exata, byte a byte.
 
 ## Buscas de chave
 | Busca | Alcance | Resultado |
