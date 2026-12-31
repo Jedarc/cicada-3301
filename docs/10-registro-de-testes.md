@@ -38,6 +38,7 @@ Não, e ninguém consegue: sempre dá para inventar mais uma. Mas muitas famíli
 | Texto como chave: livro, iniciais ou a própria mensagem | descartada sozinha | texto tem letras preferidas, e elas vazariam |
 | Runa que depende de outra cifrada, até 80 antes | descartada com tabela fixa | haveria ligação entre as duas |
 | Duas camadas: livro + primos, contador, Fibonacci ou palavra | testada em parte | só com os livros e camadas da lista abaixo |
+| Alfabeto embaralhado por uma palavra | testada em parte | [10.633 alfabetos](#e-se-o-alfabeto-estiver-embaralhado); com sequência conhecida e sem pulos, vale para qualquer alfabeto |
 | Alfabeto que se reorganiza a cada letra (Chaocipher, baralho) | testada em parte | Chaocipher daria umas 450 repetidas; veja as simulações abaixo |
 | Salt | testada em parte | veja a seguir |
 | Números calculados do livro, como a soma de cada linha | em aberto | não deixam marca; só testamos os livros da lista |
@@ -92,7 +93,31 @@ Dentro de uma mesma palavra, runas a cinco posições de distância são iguais 
 
 - **Se fosse real,** a cifra giraria em ciclos de cinco dentro da palavra.
 - **O que pesa contra:** com o alfabeto na ordem normal, as runas a cinco de distância que são *diferentes* também guardariam um rastro do inglês. Esse rastro não aparece.
-- **Conclusão:** ou é sorte, ou o alfabeto da cifra está embaralhado. Só com estas páginas não dá para decidir.
+- **Conclusão:** ou é sorte, ou o alfabeto da cifra está embaralhado. Só com estas páginas não dá para decidir, e [procurar esse alfabeto](#e-se-o-alfabeto-estiver-embaralhado) não deu em nada.
+
+## E se o alfabeto estiver embaralhado?
+É comum embaralhar o alfabeto com uma palavra: com CICADA, ele começaria por C, I, A, D e depois viria o resto. Também pode ser que o texto não esteja em inglês. Testamos as duas ideias juntas.
+
+**Sem adivinhar o alfabeto.** Runas cifradas com o mesmo valor de chave formam uma troca simples de letras. Se a sequência da chave está certa, as repetições aparecem, seja qual for o alfabeto ou o idioma.
+
+| O que testamos | Resultado |
+|---|---|
+| 33 sequências (primos, totiente, Fibonacci, π, quadrados...), contadas por livro, seção, página, linha, palavra e frase: 87.404 combinações | a melhor marcou 4,6; a certa marcaria de 33 a 461 |
+
+**Limite:** só vale se a chave não perde o passo. Pulos e runas falsas que atrasam a chave escondem o sinal.
+
+**Adivinhando a palavra.** Para cobrir esse limite, buscamos aceitando pulos e runas falsas:
+
+| Busca | Tamanho | Textos plantados que abriram | Páginas |
+|---|---|---|---|
+| 10.633 alfabetos, 333 chaves, 15 modos de uso, em inglês | 44 bilhões | 45 de 60 com pulos, 27 de 60 com falsas | igual ao sorteio |
+| Os mesmos, em latim | 44 bilhões | 42 e 23 de 60 | igual ao sorteio |
+| Os mesmos, em inglês antigo | 44 bilhões | 42 e 22 de 60 | igual ao sorteio |
+| Alfabeto normal, os 63 livros como chave, texto em latim ou inglês antigo | 3,9 trilhões, com os controles | iniciais de linha: 18 e 13 de 20; livro + primos: 4 de 20 | nada legível |
+
+- **Cada página foi testada desde o começo da chave.** Uma chave que continua de uma página para a outra só entra no primeiro teste.
+- **O ponto fraco:** com runas falsas, a busca acha menos da metade dos casos. Não achar pesa contra, mas não encerra o assunto.
+- **O modelo de inglês antigo** foi treinado só com o *Beowulf*, então é o menos confiável dos três.
 
 ## Frases que somam primos
 Trocando cada runa pelo seu número primo e somando, as frases já decifradas dão primos demais. Também já tinha sido notado por outros; conferimos.
