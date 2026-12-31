@@ -38,6 +38,7 @@ Não, e ninguém consegue: sempre dá para inventar mais uma. Mas muitas famíli
 | Texto como chave: livro, iniciais ou a própria mensagem | descartada sozinha | texto tem letras preferidas, e elas vazariam |
 | Runa que depende de outra cifrada, até 80 antes | descartada com tabela fixa | haveria ligação entre as duas |
 | Duas camadas: livro + primos, contador, Fibonacci ou palavra | testada em parte | só com os livros e camadas da lista abaixo |
+| Alfabeto que se reorganiza a cada letra (Chaocipher, baralho) | testada em parte | Chaocipher daria umas 450 repetidas; veja as simulações abaixo |
 | Salt | testada em parte | veja a seguir |
 | Números calculados do livro, como a soma de cada linha | em aberto | não deixam marca; só testamos os livros da lista |
 | Cifras modernas (RC4, AES, hash) e chave sorteada | em aberto | o resultado parece sorteio; sem a chave não há o que ver |
@@ -61,6 +62,35 @@ Salt é um pedaço aleatório misturado à senha, para a mesma senha dar resulta
 | Senha + salt passando por hash ou RC4 | 277 senhas, 21 salts por página, 7 algoritmos | igual ao sorteio |
 
 **Limite:** um salt longo, diferente em cada página, com uma senha que não está na lista, passaria despercebido.
+
+## Por que quase não há runas repetidas?
+Cifrar um texto qualquer daria umas 446 repetidas; o livro tem 86. Simulamos várias regras, 25 vezes cada, para ver quais chegam perto.
+
+| Regra simulada | Repetidas | Combina com o livro? |
+|---|---|---|
+| Chave comum, Chaocipher | 450 | não |
+| Pular um valor da chave quando a runa repetiria | 16 | não |
+| Pular até parar de repetir | 0 | não |
+| Pular só em 4 de cada 5 vezes, ao acaso | 97 | **sim** |
+| Nunca repetir, e depois espalhar 10% de runas falsas | 87 | **sim** |
+| Nunca repetir, e depois embaralhar blocos de 5 runas | 88 | não: as repetidas cairiam em posições regulares |
+| Baralho sem chave: a runa usada muda de lugar | varia | quase nunca: 2 de 300 baralhos imitaram as páginas |
+
+No baralho simulado, toda repetida viria da mesma letra do texto. As posições das 86 dentro das palavras não combinam com nenhuma letra que testamos.
+
+- **O que sobra:** as duas regras marcadas com sim deixam a mesma marca, e não dá para separá-las só pelas runas. A segunda já tinha sido proposta no registro do Pastebin citado no fim da página, porque também explicaria palavras compridas demais.
+- **Por que importa:** com runas falsas no meio, uma chave certa sairia do passo a cada dez runas. Nossas buscas acima não preveem isso.
+
+## A página da deep web
+A página 73 dá só o hash de 512 bits de uma página, sem endereço. Um hash confirma um arquivo que se tem em mãos, mas não diz onde ele está.
+
+| Teste | Alcance | Resultado |
+|---|---|---|
+| Hash de tudo o que está guardado | 2.473 arquivos dos acervos e do repositório, com variações de quebra de linha e linha por linha | nenhum igual |
+| Hash dos endereços `.onion` conhecidos | 23 endereços, 828 formas de escrever | nenhum igual |
+
+- **Algoritmos:** SHA-512, SHA3-512, Keccak-512, BLAKE2b, Whirlpool e Streebog. Faltam outros de 512 bits, como Skein e BLAKE-512.
+- **Não acessamos nenhum endereço.** Os `.onion` curtos daquela época deixaram de funcionar na rede Tor em 2021. Resta alguém ter guardado uma cópia exata, byte a byte.
 
 ## Buscas de chave
 | Busca | Alcance | Resultado |
@@ -107,7 +137,7 @@ Boa parte das medidas acima já tinha sido publicada. Vale ler antes de começar
 - [LiberPrayground](https://relikd.github.io/LiberPrayground/results), com análises por página.
 
 ## Para onde ir agora (opinião)
-Chutar mais livros rende pouco. Vale mais explicar **a regra que evita repetidas** ou achar a página da deep web que a [página 73](05-liber-primus.md#a-pendência-mais-concreta) cita.
+Chutar mais livros rende pouco. Vale mais refazer as buscas aceitando **runas falsas** no meio do texto, ou encontrar uma cópia antiga da página que a [página 73](05-liber-primus.md#a-pendência-mais-concreta) cita.
 
 ---
 [← Pistas em aberto](09-pistas-em-aberto.md)
